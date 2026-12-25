@@ -1,0 +1,148 @@
+{
+  "description": "Curated academic color palettes distilled from the 30 reference architecture figures. Select or adapt a palette to match the model's semantic roles rather than copying blindly.",
+  "palettes": [
+    {
+      "id": "nature-restraint",
+      "name": "Nature Editorial Restraint",
+      "inspired_by": ["30_AlphaFold_3_Fig1d", "12_DeepSeek-V3_Fig2"],
+      "best_for": "Complex multi-stage systems, scientific AI, high-density LLM/MoE macro+micro figures",
+      "background": "#FFFFFF",
+      "container_fill": "#F8FAFC",
+      "container_stroke": "#94A3B8",
+      "module_neutral_fill": "#F4F5F7",
+      "module_neutral_stroke": "#64748B",
+      "text_primary": "#1E293B",
+      "text_secondary": "#475569",
+      "semantic_fills": {
+        "primary_blue": {"fill": "#E8F1FA", "stroke": "#2B6CB0"},
+        "secondary_amber": {"fill": "#FEF3C7", "stroke": "#B45309"},
+        "accent_green": {"fill": "#E6F4EA", "stroke": "#1E7E34"},
+        "accent_rose": {"fill": "#FDE8E8", "stroke": "#C53030"},
+        "accent_lilac": {"fill": "#F3E8FF", "stroke": "#6B46C1"}
+      },
+      "wire_colors": {
+        "main": "#1E3A5F",
+        "condition": "#D97706",
+        "feedback": "#15803D",
+        "muted": "#94A3B8"
+      }
+    },
+    {
+      "id": "modern-pastel-cards",
+      "name": "Modern Borderless Pastel (DiT / SAM / Qwen Style)",
+      "inspired_by": ["09_DiT_Fig3", "22_SAM_Fig4", "13_Qwen2.5-Omni_Fig2"],
+      "best_for": "Diffusion Transformers, promptable foundation models, modern clean sans-serif figures",
+      "background": "#FFFFFF",
+      "container_fill": "#F7F8FA",
+      "container_stroke": "#CBD5E1",
+      "text_primary": "#1F2937",
+      "text_secondary": "#6B7280",
+      "semantic_fills": {
+        "latent_gray": {"fill": "#E5E7EB", "stroke": "none"},
+        "norm_embed_blue": {"fill": "#D2E3FC", "stroke": "#7BAAF7"},
+        "attention_amber": {"fill": "#FDE2B3", "stroke": "#F59E0B"},
+        "ffn_green": {"fill": "#CBEBD2", "stroke": "#34A853"},
+        "condition_lilac": {"fill": "#E4D7F5", "stroke": "#8B5CF6"},
+        "cross_coral": {"fill": "#FAD2CF", "stroke": "#EA4335"}
+      },
+      "wire_colors": {
+        "main": "#1F2937",
+        "condition": "#4B5563",
+        "muted": "#9CA3AF"
+      }
+    },
+    {
+      "id": "classic-transformer-vector",
+      "name": "Classic High-Clarity Academic Vector (Transformer / MMDiT / Switch)",
+      "inspired_by": ["01_Transformer_Fig1", "10_MMDiT_Fig2", "16_Switch_Transformer_Fig2"],
+      "best_for": "Detailed sublayer math graphs, encoder-decoder towers, dual-stream blocks",
+      "background": "#FFFFFF",
+      "container_fill": "#F5F5F5",
+      "container_stroke": "#333333",
+      "text_primary": "#111827",
+      "text_secondary": "#374151",
+      "semantic_fills": {
+        "attention_peach": {"fill": "#FFE4C4", "stroke": "#B45309"},
+        "ffn_sky": {"fill": "#D6ECFA", "stroke": "#2563EB"},
+        "norm_cream": {"fill": "#F5F6CE", "stroke": "#854D0E"},
+        "embed_blush": {"fill": "#FCE4E4", "stroke": "#B91C1C"},
+        "linear_lavender": {"fill": "#E6E6FA", "stroke": "#4338CA"},
+        "output_mint": {"fill": "#D8F3DC", "stroke": "#15803D"}
+      },
+      "wire_colors": {
+        "main": "#1F2937",
+        "highlight": "#D97706",
+        "muted": "#6B7280"
+      }
+    },
+    {
+      "id": "frozen-vs-trainable",
+      "name": "Frozen vs Trainable Contrast (ControlNet / Flamingo / BLIP-2)",
+      "inspired_by": ["11_ControlNet_Fig3", "19_Flamingo_Fig3", "20_BLIP-2_Fig2"],
+      "best_for": "Adapters, multimodal bridges, frozen backbone + trainable side-branch systems",
+      "background": "#FFFFFF",
+      "container_fill": "#F0F9FF",
+      "container_stroke": "#0284C7",
+      "text_primary": "#1E293B",
+      "text_secondary": "#475569",
+      "semantic_fills": {
+        "frozen_gray": {"fill": "#EFEFEF", "stroke": "#737373"},
+        "frozen_blue": {"fill": "#DBEAFE", "stroke": "#2563EB"},
+        "trainable_teal": {"fill": "#CCFBF1", "stroke": "#0D9488"},
+        "trainable_lilac": {"fill": "#EDE9FE", "stroke": "#7C3AED"},
+        "bridge_amber": {"fill": "#FEF3C7", "stroke": "#D97706"}
+      },
+      "wire_colors": {
+        "frozen": "#9CA3AF",
+        "trainable": "#0F766E",
+        "main": "#1E293B"
+      }
+    },
+    {
+      "id": "scientific-dynamics",
+      "name": "Time Series, Graph & Continuous Dynamics (iTransformer / Graphormer / Latent ODE / DreamerV3)",
+      "inspired_by": ["25_iTransformer_Fig4", "26_Graphormer_Fig1", "28_Latent_ODE_Fig2", "29_DreamerV3_Fig3"],
+      "best_for": "GNNs, multivariate time series, Neural ODEs, world models, hybrid spatio-temporal systems",
+      "background": "#FFFFFF",
+      "container_fill": "#F8FAFC",
+      "container_stroke": "#475569",
+      "text_primary": "#0F172A",
+      "text_secondary": "#475569",
+      "semantic_fills": {
+        "variate_cyan": {"fill": "#38BDF8", "stroke": "#0369A1"},
+        "variate_teal": {"fill": "#14B8A6", "stroke": "#0F766E"},
+        "variate_gold": {"fill": "#F59E0B", "stroke": "#B45309"},
+        "ode_coral": {"fill": "#FCA5A5", "stroke": "#DC2626"},
+        "ode_mint": {"fill": "#A7F3D0", "stroke": "#059669"},
+        "graph_slate": {"fill": "#E0F2FE", "stroke": "#0284C7"},
+        "variational_blue": {"fill": "#BFDBFE", "stroke": "#1D4ED8"}
+      },
+      "wire_colors": {
+        "discrete": "#1E293B",
+        "continuous_enc": "#10B981",
+        "continuous_dec": "#EF4444",
+        "graph_edge": "#6366F1"
+      }
+    },
+    {
+      "id": "monochrome-precision",
+      "name": "Monochrome Print Precision (ConvNeXt / Swin Macro)",
+      "inspired_by": ["05_ConvNeXt_Fig4", "04_Swin_Transformer_Fig3"],
+      "best_for": "Single-column block comparisons, ablations, ultra-compact minimalist schematics",
+      "background": "#FFFFFF",
+      "container_fill": "#FAFAFA",
+      "container_stroke": "#111827",
+      "text_primary": "#111827",
+      "text_secondary": "#4B5563",
+      "semantic_fills": {
+        "module_white": {"fill": "#FFFFFF", "stroke": "#111827"},
+        "module_tint": {"fill": "#F3F4F6", "stroke": "#374151"},
+        "accent_highlight": {"fill": "#E0F2FE", "stroke": "#0369A1"}
+      },
+      "wire_colors": {
+        "main": "#111827",
+        "muted": "#6B7280"
+      }
+    }
+  ]
+}

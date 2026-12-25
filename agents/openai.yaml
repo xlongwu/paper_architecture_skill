@@ -1,0 +1,11 @@
+interface:
+  display_name: "Paper Architecture"
+  short_description: "Design and draw publication-grade deep learning model architecture diagrams using a curated 30-paper reference library."
+  default_prompt: "Analyze my model architecture, retrieve relevant reference figures, and draw an editable SVG/PDF/PNG academic architecture diagram with visual verification."
+  capabilities:
+    - model_structure_extraction
+    - multi_facet_reference_retrieval
+    - cross_paper_design_transfer
+    - editable_vector_svg_generation
+    - pdf_and_png_rendering
+    - visual_quality_iteration
