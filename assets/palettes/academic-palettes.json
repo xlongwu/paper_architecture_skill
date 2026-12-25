@@ -1,148 +1,95 @@
 {
-  "description": "Curated academic color palettes distilled from the 30 reference architecture figures. Select or adapt a palette to match the model's semantic roles rather than copying blindly.",
-  "palettes": [
+  "usage_note": "Non-prescriptive color strategies distilled from real reference papers in reference-index.json. Do NOT treat these as fixed global palettes or copy HEX values blindly—always inspect the retrieved reference PNGs and adapt fill-to-stroke grammar, neutral-vs-accent area ratio, and contrast hierarchy to fit the specific model structure.",
+  "anti_patterns_to_avoid": [
+    "Tailwind CSS / Web-UI default color cards (uniform light-tint fill + same-hue darker border on every box)",
+    "AI blue-purple gradients, neon highlights, drop shadows, and glossy 3D bevels",
+    "Uniform macaron/rainbow palettes where every module has equal lightness, saturation, and visual weight",
+    "Heavy colored background fills on every grouping container instead of letting white canvas breathe"
+  ],
+  "color_strategies": [
     {
-      "id": "nature-restraint",
-      "name": "Nature Editorial Restraint",
-      "inspired_by": ["30_AlphaFold_3_Fig1d", "12_DeepSeek-V3_Fig2"],
-      "best_for": "Complex multi-stage systems, scientific AI, high-density LLM/MoE macro+micro figures",
-      "background": "#FFFFFF",
-      "container_fill": "#F8FAFC",
-      "container_stroke": "#94A3B8",
-      "module_neutral_fill": "#F4F5F7",
-      "module_neutral_stroke": "#64748B",
-      "text_primary": "#1E293B",
-      "text_secondary": "#475569",
-      "semantic_fills": {
-        "primary_blue": {"fill": "#E8F1FA", "stroke": "#2B6CB0"},
-        "secondary_amber": {"fill": "#FEF3C7", "stroke": "#B45309"},
-        "accent_green": {"fill": "#E6F4EA", "stroke": "#1E7E34"},
-        "accent_rose": {"fill": "#FDE8E8", "stroke": "#C53030"},
-        "accent_lilac": {"fill": "#F3E8FF", "stroke": "#6B46C1"}
+      "id": "nature-monochrome-modules-colored-wires",
+      "name": "Nature Restraint: Neutral Modules + Semantic Colored Wires",
+      "reference_figures": ["30_AlphaFold_3_Fig1d"],
+      "fill_stroke_grammar": "Off-white neutral modules (#F3F4F4 fill, hairline #A8AEB5 stroke); semantic color lives strictly on directional wires and tiny representation swatches.",
+      "area_ratio": "~85% white/neutral canvas + modules; ~15% colored wires & mini tensor icons.",
+      "emphasis_mechanism": "Module box area/block-count sizing + colored dataflow tracks (warm ochre input, deep navy trunk/recycling, forest green diffusion/output).",
+      "observed_paper_tones": {
+        "module_neutral": {"fill": "#F3F4F4", "stroke": "#A8AEB5"},
+        "wire_input": "#D98218",
+        "wire_trunk": "#1E4B7A",
+        "wire_iterative": "#2E7D32",
+        "text": "#1A1A1A"
       },
-      "wire_colors": {
-        "main": "#1E3A5F",
-        "condition": "#D97706",
-        "feedback": "#15803D",
-        "muted": "#94A3B8"
-      }
+      "best_for": "Complex multi-stage scientific AI pipelines, dual-track representations, Nature/Science executive overviews."
     },
     {
-      "id": "modern-pastel-cards",
-      "name": "Modern Borderless Pastel (DiT / SAM / Qwen Style)",
-      "inspired_by": ["09_DiT_Fig3", "22_SAM_Fig4", "13_Qwen2.5-Omni_Fig2"],
-      "best_for": "Diffusion Transformers, promptable foundation models, modern clean sans-serif figures",
-      "background": "#FFFFFF",
-      "container_fill": "#F7F8FA",
-      "container_stroke": "#CBD5E1",
-      "text_primary": "#1F2937",
-      "text_secondary": "#6B7280",
-      "semantic_fills": {
-        "latent_gray": {"fill": "#E5E7EB", "stroke": "none"},
-        "norm_embed_blue": {"fill": "#D2E3FC", "stroke": "#7BAAF7"},
-        "attention_amber": {"fill": "#FDE2B3", "stroke": "#F59E0B"},
-        "ffn_green": {"fill": "#CBEBD2", "stroke": "#34A853"},
-        "condition_lilac": {"fill": "#E4D7F5", "stroke": "#8B5CF6"},
-        "cross_coral": {"fill": "#FAD2CF", "stroke": "#EA4335"}
+      "id": "paper-fill-black-stroke",
+      "name": "Classic Academic Vector: Muted Semantic Fills + Crisp Black Strokes",
+      "reference_figures": ["01_Transformer_Fig1", "12_DeepSeek-V3_Fig2", "14_Mamba_Fig3", "15_Mamba-2_Fig6", "26_Graphormer_Fig1"],
+      "fill_stroke_grammar": "Uniform crisp dark charcoal/black strokes (#1F1F1F, 1.2-1.8px) on all modules regardless of fill hue; calm low-chroma paper fills distinguish only functional roles.",
+      "area_ratio": "~70% clean white canvas & white/cream neutrals; ~25% muted role fills; ~5% high-contrast focal accents (e.g., crimson wire vars or gold gating bars).",
+      "emphasis_mechanism": "Neutral white/cream for routine blocks; muted sage/slate-blue/warm-ochre for key innovations; thick black outline or crimson/gold accent for active paths.",
+      "observed_paper_tones": {
+        "neutral_cream": "#FDF3D7",
+        "neutral_white": "#FFFFFF",
+        "stroke_uniform": "#222222",
+        "muted_sage": "#CDE2C6",
+        "muted_slate_blue": "#D4E3F0",
+        "muted_apricot": "#FBE0C3",
+        "focal_crimson": "#B81D24",
+        "focal_ochre": "#D99B26"
       },
-      "wire_colors": {
-        "main": "#1F2937",
-        "condition": "#4B5563",
-        "muted": "#9CA3AF"
-      }
+      "best_for": "LLM/MoE macro+micro expansions, SSM/linear-attention blocks, GNN structural bias figures, encoder-decoder towers."
     },
     {
-      "id": "classic-transformer-vector",
-      "name": "Classic High-Clarity Academic Vector (Transformer / MMDiT / Switch)",
-      "inspired_by": ["01_Transformer_Fig1", "10_MMDiT_Fig2", "16_Switch_Transformer_Fig2"],
-      "best_for": "Detailed sublayer math graphs, encoder-decoder towers, dual-stream blocks",
-      "background": "#FFFFFF",
-      "container_fill": "#F5F5F5",
-      "container_stroke": "#333333",
-      "text_primary": "#111827",
-      "text_secondary": "#374151",
-      "semantic_fills": {
-        "attention_peach": {"fill": "#FFE4C4", "stroke": "#B45309"},
-        "ffn_sky": {"fill": "#D6ECFA", "stroke": "#2563EB"},
-        "norm_cream": {"fill": "#F5F6CE", "stroke": "#854D0E"},
-        "embed_blush": {"fill": "#FCE4E4", "stroke": "#B91C1C"},
-        "linear_lavender": {"fill": "#E6E6FA", "stroke": "#4338CA"},
-        "output_mint": {"fill": "#D8F3DC", "stroke": "#15803D"}
+      "id": "borderless-flat-with-opacity-hierarchy",
+      "name": "Borderless Flat Editorial + Opacity Focus (DiT / MAE Style)",
+      "reference_figures": ["09_DiT_Fig3", "21_MAE_Fig1", "19_Flamingo_Fig3"],
+      "fill_stroke_grammar": "Borderless flat fills (stroke='none') on internal cards inside one clean crisp outer outline; black routing wires create crisp figure-ground contrast without box-border clutter.",
+      "area_ratio": "~75% white/pale-gray neutral space; ~25% soft flat role cards; secondary baseline variants dimmed to ~35% opacity.",
+      "emphasis_mechanism": "Opacity contrast (100% proposed vs 35% baselines), module size proportion (heavy encoder vs small decoder), and crisp black lines over borderless fills.",
+      "observed_paper_tones": {
+        "canvas_panel": "#F7F8FA",
+        "neutral_card": "#E6E8EC",
+        "cool_blue_card": "#D2E2F7",
+        "warm_amber_card": "#F9D69B",
+        "muted_green_card": "#CBE6CD",
+        "wire_dark": "#1A1A1A"
       },
-      "wire_colors": {
-        "main": "#1F2937",
-        "highlight": "#D97706",
-        "muted": "#6B7280"
-      }
+      "best_for": "Diffusion Transformers, masked autoencoders, clean sans-serif modern CV/VLM papers contrasting variants."
     },
     {
-      "id": "frozen-vs-trainable",
-      "name": "Frozen vs Trainable Contrast (ControlNet / Flamingo / BLIP-2)",
-      "inspired_by": ["11_ControlNet_Fig3", "19_Flamingo_Fig3", "20_BLIP-2_Fig2"],
-      "best_for": "Adapters, multimodal bridges, frozen backbone + trainable side-branch systems",
-      "background": "#FFFFFF",
-      "container_fill": "#F0F9FF",
-      "container_stroke": "#0284C7",
-      "text_primary": "#1E293B",
-      "text_secondary": "#475569",
-      "semantic_fills": {
-        "frozen_gray": {"fill": "#EFEFEF", "stroke": "#737373"},
-        "frozen_blue": {"fill": "#DBEAFE", "stroke": "#2563EB"},
-        "trainable_teal": {"fill": "#CCFBF1", "stroke": "#0D9488"},
-        "trainable_lilac": {"fill": "#EDE9FE", "stroke": "#7C3AED"},
-        "bridge_amber": {"fill": "#FEF3C7", "stroke": "#D97706"}
+      "id": "unboxed-white-canvas-colored-trajectories",
+      "name": "Clean Unboxed White Canvas + Semantic Trajectories / Tensors",
+      "reference_figures": ["02_U-Net_Fig1", "28_Latent_ODE_Fig2", "06_DETR_Fig2", "07_DDPM_Fig2"],
+      "fill_stroke_grammar": "No heavy colored container backdrops; elements float cleanly on pure white canvas (or thin dashed divider lines) so colored feature bars, ODE trajectories, or query slots carry 100% of visual focus.",
+      "area_ratio": "~80% pure white space; ~20% high-signal technical graphics (proportional bars, curved trajectories, color-tracked queries).",
+      "emphasis_mechanism": "Spatial figure-ground contrast on white canvas; vivid focal hues reserved strictly for continuous trajectories, operation arrows, or tracked slots.",
+      "observed_paper_tones": {
+        "canvas": "#FFFFFF",
+        "steel_blue_bar": "#6C9BD2",
+        "emerald_trajectory": "#2F9E66",
+        "coral_trajectory": "#E05A5A",
+        "periwinkle_latent": "#A9C4EB",
+        "ink": "#1A1A1A"
       },
-      "wire_colors": {
-        "frozen": "#9CA3AF",
-        "trainable": "#0F766E",
-        "main": "#1E293B"
-      }
+      "best_for": "U-Net multi-scale architectures, Neural/Latent ODEs, DETR query tracking, probabilistic graphical models."
     },
     {
-      "id": "scientific-dynamics",
-      "name": "Time Series, Graph & Continuous Dynamics (iTransformer / Graphormer / Latent ODE / DreamerV3)",
-      "inspired_by": ["25_iTransformer_Fig4", "26_Graphormer_Fig1", "28_Latent_ODE_Fig2", "29_DreamerV3_Fig3"],
-      "best_for": "GNNs, multivariate time series, Neural ODEs, world models, hybrid spatio-temporal systems",
-      "background": "#FFFFFF",
-      "container_fill": "#F8FAFC",
-      "container_stroke": "#475569",
-      "text_primary": "#0F172A",
-      "text_secondary": "#475569",
-      "semantic_fills": {
-        "variate_cyan": {"fill": "#38BDF8", "stroke": "#0369A1"},
-        "variate_teal": {"fill": "#14B8A6", "stroke": "#0F766E"},
-        "variate_gold": {"fill": "#F59E0B", "stroke": "#B45309"},
-        "ode_coral": {"fill": "#FCA5A5", "stroke": "#DC2626"},
-        "ode_mint": {"fill": "#A7F3D0", "stroke": "#059669"},
-        "graph_slate": {"fill": "#E0F2FE", "stroke": "#0284C7"},
-        "variational_blue": {"fill": "#BFDBFE", "stroke": "#1D4ED8"}
+      "id": "monochrome-plus-single-accent",
+      "name": "Monochrome Precision + Single Structural Accent",
+      "reference_figures": ["05_ConvNeXt_Fig4", "04_Swin_Transformer_Fig3", "11_ControlNet_Fig3"],
+      "fill_stroke_grammar": "Routine/frozen/macro modules rendered in crisp black-and-white or cool light gray (#EFEFEF + #666666); only the novel trainable branch or zoomed micro sublayers introduce 1-2 controlled accents.",
+      "area_ratio": "~80% monochrome white/gray; ~20% targeted accent on the proposed addition.",
+      "emphasis_mechanism": "Instant frozen-vs-trainable or macro-vs-micro contrast that survives B&W printing effortlessly.",
+      "observed_paper_tones": {
+        "frozen_gray": {"fill": "#EFEFEF", "stroke": "#6E6E6E"},
+        "mono_white": {"fill": "#FFFFFF", "stroke": "#1A1A1A"},
+        "trainable_teal": {"fill": "#D8EEF2", "stroke": "#1B6B7A"},
+        "accent_plum": {"fill": "#D9C3D8", "stroke": "#222222"}
       },
-      "wire_colors": {
-        "discrete": "#1E293B",
-        "continuous_enc": "#10B981",
-        "continuous_dec": "#EF4444",
-        "graph_edge": "#6366F1"
-      }
-    },
-    {
-      "id": "monochrome-precision",
-      "name": "Monochrome Print Precision (ConvNeXt / Swin Macro)",
-      "inspired_by": ["05_ConvNeXt_Fig4", "04_Swin_Transformer_Fig3"],
-      "best_for": "Single-column block comparisons, ablations, ultra-compact minimalist schematics",
-      "background": "#FFFFFF",
-      "container_fill": "#FAFAFA",
-      "container_stroke": "#111827",
-      "text_primary": "#111827",
-      "text_secondary": "#4B5563",
-      "semantic_fills": {
-        "module_white": {"fill": "#FFFFFF", "stroke": "#111827"},
-        "module_tint": {"fill": "#F3F4F6", "stroke": "#374151"},
-        "accent_highlight": {"fill": "#E0F2FE", "stroke": "#0369A1"}
-      },
-      "wire_colors": {
-        "main": "#111827",
-        "muted": "#6B7280"
-      }
+      "best_for": "Adapters/ControlNet, block-design comparisons, hierarchical macro + colored micro pairs, single-column figures."
     }
   ]
 }

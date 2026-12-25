@@ -26,11 +26,17 @@ Render via `render_preview.py --all` and inspect the `.png` directly using `read
 - [ ] Minimal wire crossings; long skips/loops route cleanly outside dense module cores.
 - [ ] Balanced whitespace and margins on all four sides (no lopsided empty corner or cramped edge).
 
-### 3. Visual Semantics & Publication Polish
+### 3. Scientific Color Strategy & Anti-Template Audit
+- [ ] **No AI / Web-UI template look**: Does NOT rely on Tailwind/Web-UI palettes, blue-purple gradients, uniform macaron boxes, or identical light-fill + same-hue-dark-stroke cards everywhere.
+- [ ] **Clear visual hierarchy**: Ordinary compute blocks recede in calm neutrals/muted tones; core innovation(s) stand out via deliberate contrast, stroke weight, or localized accent color—elements do NOT all compete at the same lightness and saturation.
+- [ ] **Color semantics & area balance**: Identical module/data types share consistent color meaning; whitespace and neutral tones dominate the canvas area; no gratuitous tinted backdrop boxes, gradients, or shadows.
+- [ ] **High text contrast & print legibility**: All labels remain sharp and readable when scaled down to ~50% (journal column width) and in grayscale print.
+- [ ] **Compact legend** present whenever ≥ 3 visual encodings (colors, dashes, hatches, badges) are used.
+
+### 4. Technical Visual Richness & Deliverables
 - [ ] Visual primitives reflect real technical semantics (waveforms, cuboids, graphs, matrices, trapezoids, token strips, histograms)—not monotonous uniform rectangles.
-- [ ] Color coding is semantically consistent, harmonious, low-saturation, and explained via a compact legend whenever ≥ 3 visual encodings are used.
-- [ ] Typography is crisp, aligned, and remains legible if scaled down to ~50% (journal column print size).
-- [ ] Both `.svg` (editable source) and `.pdf` (vector for LaTeX/Word) + `.png` (high-DPI preview) are generated and verified.
+- [ ] `.svg` (editable source), `.pdf` (exact-size vector), and `.png` (high-DPI preview) are all generated and verified.
 
 ## Stage C: Iteration Rule
-If **any** item in Stage B fails (even a minor label squeeze, crooked wire, arrow touching text, or imbalanced panel), edit the SVG / generator script, re-render PNG & PDF, and re-inspect the PNG until clean. Do not declare completion on uninspected output.
+- If any layout, routing, or text defect appears, edit the source script/SVG, re-render PNG & PDF, and re-inspect the PNG.
+- **Color-strategy reset rule**: If the rendered PNG looks like an AI template, web dashboard, or commercial infographic, **redesign the overall color strategy** (fill-to-stroke grammar, neutral area ratio, focal contrast) rather than merely swapping one or two HEX codes.

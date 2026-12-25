@@ -1,223 +1,224 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1360" height="620" viewBox="0 0 1360 620">
   <defs>
-    <marker id="arrow-dark" viewBox="0 0 8.0 8.0" refX="6.8" refY="4.0" markerWidth="8.0" markerHeight="8.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.0 4.00 L 0 7.60 z" fill="#1E293B"/></marker>
-    <marker id="arrow-muted" viewBox="0 0 8.0 8.0" refX="6.8" refY="4.0" markerWidth="8.0" markerHeight="8.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.0 4.00 L 0 7.60 z" fill="#64748B"/></marker>
-    <marker id="arr-B45309-16" viewBox="0 0 7.2 7.2" refX="6.1" refY="3.6" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.36 L 7.2 3.60 L 0 6.84 z" fill="#B45309"/></marker>
-    <marker id="arr-0F766E-16" viewBox="0 0 7.2 7.2" refX="6.1" refY="3.6" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.36 L 7.2 3.60 L 0 6.84 z" fill="#0F766E"/></marker>
-    <marker id="arr-B45309-14" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#B45309"/></marker>
-    <marker id="arr-0F766E-14" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#0F766E"/></marker>
-    <marker id="arr-B45309-17" viewBox="0 0 7.6 7.6" refX="6.5" refY="3.8" markerWidth="7.6" markerHeight="7.6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.38 L 7.6 3.82 L 0 7.27 z" fill="#B45309"/></marker>
-    <marker id="arr-0F766E-17" viewBox="0 0 7.6 7.6" refX="6.5" refY="3.8" markerWidth="7.6" markerHeight="7.6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.38 L 7.6 3.82 L 0 7.27 z" fill="#0F766E"/></marker>
-    <marker id="arr-4338CA-18" viewBox="0 0 8.1 8.1" refX="6.9" refY="4.0" markerWidth="8.1" markerHeight="8.1" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.1 4.05 L 0 7.70 z" fill="#4338CA"/></marker>
-    <marker id="arr-15803D-18" viewBox="0 0 8.1 8.1" refX="6.9" refY="4.0" markerWidth="8.1" markerHeight="8.1" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.1 4.05 L 0 7.70 z" fill="#15803D"/></marker>
-    <marker id="arr-4338CA-14" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#4338CA"/></marker>
-    <marker id="arr-0F766E-18" viewBox="0 0 8.1 8.1" refX="6.9" refY="4.0" markerWidth="8.1" markerHeight="8.1" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.1 4.05 L 0 7.70 z" fill="#0F766E"/></marker>
-    <marker id="arr-B45309-18" viewBox="0 0 8.1 8.1" refX="6.9" refY="4.0" markerWidth="8.1" markerHeight="8.1" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.1 4.05 L 0 7.70 z" fill="#B45309"/></marker>
-    <marker id="arr-4338CA-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#4338CA"/></marker>
-    <marker id="arr-B45309-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#B45309"/></marker>
-    <marker id="arr-0F766E-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#0F766E"/></marker>
-    <marker id="arr-312E81-16" viewBox="0 0 7.2 7.2" refX="6.1" refY="3.6" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.36 L 7.2 3.60 L 0 6.84 z" fill="#312E81"/></marker>
-    <marker id="arr-1E293B-16" viewBox="0 0 7.2 7.2" refX="6.1" refY="3.6" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.36 L 7.2 3.60 L 0 6.84 z" fill="#1E293B"/></marker>
-    <marker id="arr-475569-14" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#475569"/></marker>
+    <marker id="arrow-dark" viewBox="0 0 8.0 8.0" refX="6.8" refY="4.0" markerWidth="8.0" markerHeight="8.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.0 4.00 L 0 7.60 z" fill="#1A1A1A"/></marker>
+    <marker id="arrow-muted" viewBox="0 0 8.0 8.0" refX="6.8" refY="4.0" markerWidth="8.0" markerHeight="8.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.0 4.00 L 0 7.60 z" fill="#666666"/></marker>
+    <marker id="arr-7A4A1C-16" viewBox="0 0 7.2 7.2" refX="6.1" refY="3.6" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.36 L 7.2 3.60 L 0 6.84 z" fill="#7A4A1C"/></marker>
+    <marker id="arr-1E5F5C-16" viewBox="0 0 7.2 7.2" refX="6.1" refY="3.6" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.36 L 7.2 3.60 L 0 6.84 z" fill="#1E5F5C"/></marker>
+    <marker id="arr-7A4A1C-14" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#7A4A1C"/></marker>
+    <marker id="arr-1E5F5C-14" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#1E5F5C"/></marker>
+    <marker id="arr-2B4C7E-17" viewBox="0 0 7.6 7.6" refX="6.5" refY="3.8" markerWidth="7.6" markerHeight="7.6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.38 L 7.6 3.82 L 0 7.27 z" fill="#2B4C7E"/></marker>
+    <marker id="arr-2C6B3F-18" viewBox="0 0 8.1 8.1" refX="6.9" refY="4.0" markerWidth="8.1" markerHeight="8.1" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.1 4.05 L 0 7.70 z" fill="#2C6B3F"/></marker>
+    <marker id="arr-2B4C7E-14" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#2B4C7E"/></marker>
+    <marker id="arr-1F1F1F-17" viewBox="0 0 7.6 7.6" refX="6.5" refY="3.8" markerWidth="7.6" markerHeight="7.6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.38 L 7.6 3.82 L 0 7.27 z" fill="#1F1F1F"/></marker>
+    <marker id="arr-7A4A1C-18" viewBox="0 0 8.1 8.1" refX="6.9" refY="4.0" markerWidth="8.1" markerHeight="8.1" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.1 4.05 L 0 7.70 z" fill="#7A4A1C"/></marker>
+    <marker id="arr-1E5F5C-18" viewBox="0 0 8.1 8.1" refX="6.9" refY="4.0" markerWidth="8.1" markerHeight="8.1" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.1 4.05 L 0 7.70 z" fill="#1E5F5C"/></marker>
+    <marker id="arr-2B4C7E-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#2B4C7E"/></marker>
+    <marker id="arr-7A4A1C-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#7A4A1C"/></marker>
+    <marker id="arr-1E5F5C-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#1E5F5C"/></marker>
+    <marker id="arr-1F1F1F-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#1F1F1F"/></marker>
+    <marker id="arr-C86D1F-16" viewBox="0 0 7.2 7.2" refX="6.1" refY="3.6" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.36 L 7.2 3.60 L 0 6.84 z" fill="#C86D1F"/></marker>
+    <marker id="arr-1F1F1F-16" viewBox="0 0 7.2 7.2" refX="6.1" refY="3.6" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.36 L 7.2 3.60 L 0 6.84 z" fill="#1F1F1F"/></marker>
+    <marker id="arr-555555-13" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#555555"/></marker>
+    <marker id="arr-2B4C7E-16" viewBox="0 0 7.2 7.2" refX="6.1" refY="3.6" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.36 L 7.2 3.60 L 0 6.84 z" fill="#2B4C7E"/></marker>
   </defs>
   <rect width="1360" height="620" fill="#FFFFFF"/>
   <g id="layer-containers">
-    <line x1="948" y1="14" x2="948" y2="604" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6,5"/>
-    <rect x="114.0" y="80.0" width="408.0" height="152.0" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2" stroke-dasharray="6,4"/>
-    <text x="126.0" y="96.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#92400E">Spatial Conv Branch (DW-Separable)</text>
-    <rect x="114.0" y="346.0" width="408.0" height="152.0" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2" stroke-dasharray="6,4"/>
-    <text x="126.0" y="362.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#115E59">Frequency Spectral Branch (FFT / Wavelet Mix)</text>
-    <rect x="554.0" y="164.0" width="298.0" height="250.0" rx="10" fill="#F8FAFC" stroke="#2563EB" stroke-width="1.4" stroke-dasharray="6,4"/>
-    <text x="566.0" y="180.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#1E3A8A">Multi-Scale Pyramid Decoder</text>
-    <rect x="22.0" y="526.0" width="910.0" height="70.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
-    <rect x="968.0" y="48.0" width="372.0" height="548.0" rx="12" fill="#F8FAFF" stroke="#4338CA" stroke-width="1.6" stroke-dasharray="6,4"/>
+    <line x1="948" y1="14" x2="948" y2="604" stroke="#666666" stroke-width="1.3" stroke-dasharray="6,5"/>
+    <rect x="114.0" y="80.0" width="408.0" height="152.0" rx="8" fill="none" stroke="#777777" stroke-width="1.2" stroke-dasharray="6,4"/>
+    <text x="126.0" y="96.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1F1F1F">Spatial Conv Branch (DW-Separable)</text>
+    <rect x="114.0" y="346.0" width="408.0" height="152.0" rx="8" fill="none" stroke="#777777" stroke-width="1.2" stroke-dasharray="6,4"/>
+    <text x="126.0" y="362.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1F1F1F">Frequency Spectral Branch (FFT / Wavelet Mix)</text>
+    <rect x="554.0" y="164.0" width="298.0" height="250.0" rx="8" fill="none" stroke="#555555" stroke-width="1.3" stroke-dasharray="6,4"/>
+    <text x="566.0" y="180.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#1F1F1F">Multi-Scale Pyramid Decoder</text>
+    <rect x="22.0" y="526.0" width="910.0" height="70.0" rx="6" fill="#FAFAFA" stroke="#CCCCCC" stroke-width="1.0"/>
+    <rect x="968.0" y="48.0" width="372.0" height="548.0" rx="10" fill="#FFFFFF" stroke="#2B4C7E" stroke-width="1.5" stroke-dasharray="6,4"/>
   </g>
   <g id="layer-wires">
-    <path d="M 170.0,166.0 L 243.0,166.0" fill="none" stroke="#B45309" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-B45309-16)"/>
-    <path d="M 170.0,428.0 L 243.0,428.0" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-16)"/>
-    <path d="M 158.0,214.0 L 158.0,271.0" fill="none" stroke="#B45309" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-B45309-14)"/>
-    <path d="M 158.0,380.0 L 158.0,305.0" fill="none" stroke="#0F766E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-14)"/>
-    <path d="M 273.0,166.0 L 339.0,166.0" fill="none" stroke="#B45309" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-B45309-16)"/>
-    <path d="M 273.0,428.0 L 339.0,428.0" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-16)"/>
-    <path d="M 258.0,205.0 L 258.0,271.0" fill="none" stroke="#B45309" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-B45309-14)"/>
-    <path d="M 258.0,389.0 L 258.0,305.0" fill="none" stroke="#0F766E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-14)"/>
-    <path d="M 377.0,166.0 L 435.0,166.0" fill="none" stroke="#B45309" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-B45309-16)"/>
-    <path d="M 377.0,428.0 L 435.0,428.0" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-16)"/>
-    <path d="M 358.0,196.0 L 358.0,271.0" fill="none" stroke="#B45309" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-B45309-14)"/>
-    <path d="M 358.0,398.0 L 358.0,305.0" fill="none" stroke="#0F766E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-14)"/>
-    <path d="M 458.0,188.0 L 458.0,271.0" fill="none" stroke="#B45309" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-B45309-14)"/>
-    <path d="M 458.0,406.0 L 458.0,305.0" fill="none" stroke="#0F766E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-14)"/>
-    <path d="M 86.0,268.0 L 98.0,268.0 Q 104.0,268.0 104.0,262.0 L 104.0,172.0 Q 104.0,166.0 110.0,166.0 L 145.0,166.0" fill="none" stroke="#B45309" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-B45309-17)"/>
-    <path d="M 86.0,296.0 L 98.0,296.0 Q 104.0,296.0 104.0,302.0 L 104.0,422.0 Q 104.0,428.0 110.0,428.0 L 145.0,428.0" fill="none" stroke="#0F766E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-17)"/>
-    <path d="M 491.0,288.0 L 568.0,288.0" fill="none" stroke="#4338CA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-4338CA-18)"/>
-    <path d="M 611.0,288.0 L 644.0,288.0" fill="none" stroke="#15803D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-15803D-18)"/>
-    <path d="M 688.0,288.0 L 723.0,288.0" fill="none" stroke="#15803D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-15803D-18)"/>
-    <path d="M 761.0,288.0 L 800.0,288.0" fill="none" stroke="#15803D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-15803D-18)"/>
-    <path d="M 390.0,294.0 L 397.0,294.0 Q 402.0,294.0 402.0,299.0 L 402.0,309.0 Q 402.0,314.0 407.0,314.0 L 649.2,314.0 Q 651.0,314.0 651.0,315.8 L 651.0,318.0" fill="none" stroke="#4338CA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-4338CA-14)"/>
-    <path d="M 290.0,294.0 L 297.0,294.0 Q 302.0,294.0 302.0,299.0 L 302.0,321.0 Q 302.0,326.0 307.0,326.0 L 729.5,326.0 Q 730.0,326.0 730.0,326.5 L 730.0,327.0" fill="none" stroke="#4338CA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-4338CA-14)"/>
-    <path d="M 190.0,294.0 L 197.0,294.0 Q 202.0,294.0 202.0,299.0 L 202.0,333.0 Q 202.0,338.0 207.0,338.0 L 806.1,338.0 Q 807.0,338.0 807.0,337.1 L 807.0,336.0" fill="none" stroke="#4338CA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-4338CA-14)"/>
-    <path d="M 832.0,288.0 L 866.0,288.0" fill="none" stroke="#0F766E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-18)"/>
-    <path d="M 44.0,547.0 L 78.0,547.0" fill="none" stroke="#B45309" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-B45309-18)"/>
-    <path d="M 240.0,547.0 L 274.0,547.0" fill="none" stroke="#0F766E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-18)"/>
-    <path d="M 442.0,547.0 L 476.0,547.0" fill="none" stroke="#15803D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-15803D-18)"/>
-    <path d="M 658.0,547.0 L 692.0,547.0" fill="none" stroke="#4338CA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-4338CA-15)"/>
-    <path d="M 1066.0,534.0 L 1066.0,520.0 Q 1066.0,514.0 1072.0,514.0 L 1120.0,514.0 Q 1126.0,514.0 1126.0,508.0 L 1126.0,500.0" fill="none" stroke="#B45309" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-B45309-15)"/>
-    <path d="M 1242.0,534.0 L 1242.0,520.0 Q 1242.0,514.0 1236.0,514.0 L 1188.0,514.0 Q 1182.0,514.0 1182.0,508.0 L 1182.0,500.0" fill="none" stroke="#0F766E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-15)"/>
-    <path d="M 1154.0,466.0 L 1154.0,440.0" fill="none" stroke="#312E81" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-312E81-16)"/>
-    <path d="M 1154.0,406.0 L 1154.0,380.0" fill="none" stroke="#312E81" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-312E81-16)"/>
-    <path d="M 1112.0,342.0 L 1112.0,322.0 Q 1112.0,316.0 1106.0,316.0 L 1070.0,316.0 Q 1064.0,316.0 1061.4,310.6 L 1055.0,297.0" fill="none" stroke="#4338CA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-4338CA-15)"/>
-    <path d="M 1196.0,342.0 L 1196.0,322.0 Q 1196.0,316.0 1202.0,316.0 L 1238.0,316.0 Q 1244.0,316.0 1246.6,310.6 L 1253.0,297.0" fill="none" stroke="#4338CA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-4338CA-15)"/>
-    <path d="M 1018.0,534.0 L 1018.0,336.0 Q 1018.0,330.0 1024.0,330.0 L 1038.0,330.0 Q 1044.0,330.0 1044.0,324.0 L 1044.0,301.0" fill="none" stroke="#B45309" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-B45309-16)"/>
-    <path d="M 1290.0,534.0 L 1290.0,336.0 Q 1290.0,330.0 1284.0,330.0 L 1270.0,330.0 Q 1264.0,330.0 1264.0,324.0 L 1264.0,301.0" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-16)"/>
-    <path d="M 1044.0,271.0 L 1044.0,238.0 Q 1044.0,232.0 1050.0,232.0 L 1139.0,232.0" fill="none" stroke="#B45309" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-B45309-16)"/>
-    <path d="M 1264.0,271.0 L 1264.0,238.0 Q 1264.0,232.0 1258.0,232.0 L 1169.0,232.0" fill="none" stroke="#0F766E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-16)"/>
-    <path d="M 1154.0,217.0 L 1154.0,192.0" fill="none" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E293B-16)"/>
-    <path d="M 1154.0,152.0 L 1154.0,124.0" fill="none" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E293B-16)"/>
-    <path d="M 1154.0,206.0 L 1038.0,206.0 Q 1032.0,206.0 1032.0,200.0 L 1032.0,116.0 Q 1032.0,110.0 1038.0,110.0 L 1140.0,110.0" fill="none" stroke="#475569" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-475569-14)"/>
-    <path d="M 1154.0,96.0 L 1154.0,90.0" fill="none" stroke="#312E81" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-312E81-16)"/>
+    <path d="M 170.0,166.0 L 243.0,166.0" fill="none" stroke="#7A4A1C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-7A4A1C-16)"/>
+    <path d="M 170.0,428.0 L 243.0,428.0" fill="none" stroke="#1E5F5C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E5F5C-16)"/>
+    <path d="M 158.0,214.0 L 158.0,272.0" fill="none" stroke="#7A4A1C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-7A4A1C-14)"/>
+    <path d="M 158.0,380.0 L 158.0,304.0" fill="none" stroke="#1E5F5C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E5F5C-14)"/>
+    <path d="M 273.0,166.0 L 339.0,166.0" fill="none" stroke="#7A4A1C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-7A4A1C-16)"/>
+    <path d="M 273.0,428.0 L 339.0,428.0" fill="none" stroke="#1E5F5C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E5F5C-16)"/>
+    <path d="M 258.0,205.0 L 258.0,272.0" fill="none" stroke="#7A4A1C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-7A4A1C-14)"/>
+    <path d="M 258.0,389.0 L 258.0,304.0" fill="none" stroke="#1E5F5C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E5F5C-14)"/>
+    <path d="M 377.0,166.0 L 435.0,166.0" fill="none" stroke="#7A4A1C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-7A4A1C-16)"/>
+    <path d="M 377.0,428.0 L 435.0,428.0" fill="none" stroke="#1E5F5C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E5F5C-16)"/>
+    <path d="M 358.0,196.0 L 358.0,272.0" fill="none" stroke="#7A4A1C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-7A4A1C-14)"/>
+    <path d="M 358.0,398.0 L 358.0,304.0" fill="none" stroke="#1E5F5C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E5F5C-14)"/>
+    <path d="M 458.0,188.0 L 458.0,272.0" fill="none" stroke="#7A4A1C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-7A4A1C-14)"/>
+    <path d="M 458.0,406.0 L 458.0,304.0" fill="none" stroke="#1E5F5C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E5F5C-14)"/>
+    <path d="M 86.0,268.0 L 98.0,268.0 Q 104.0,268.0 104.0,262.0 L 104.0,172.0 Q 104.0,166.0 110.0,166.0 L 145.0,166.0" fill="none" stroke="#7A4A1C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-7A4A1C-16)"/>
+    <path d="M 86.0,296.0 L 98.0,296.0 Q 104.0,296.0 104.0,302.0 L 104.0,422.0 Q 104.0,428.0 110.0,428.0 L 145.0,428.0" fill="none" stroke="#1E5F5C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E5F5C-16)"/>
+    <path d="M 491.0,288.0 L 568.0,288.0" fill="none" stroke="#2B4C7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-2B4C7E-17)"/>
+    <path d="M 611.0,288.0 L 644.0,288.0" fill="none" stroke="#2C6B3F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-2C6B3F-18)"/>
+    <path d="M 688.0,288.0 L 723.0,288.0" fill="none" stroke="#2C6B3F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-2C6B3F-18)"/>
+    <path d="M 761.0,288.0 L 800.0,288.0" fill="none" stroke="#2C6B3F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-2C6B3F-18)"/>
+    <path d="M 390.0,294.0 L 397.0,294.0 Q 402.0,294.0 402.0,299.0 L 402.0,309.0 Q 402.0,314.0 407.0,314.0 L 649.2,314.0 Q 651.0,314.0 651.0,315.8 L 651.0,318.0" fill="none" stroke="#2B4C7E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-2B4C7E-14)"/>
+    <path d="M 290.0,294.0 L 297.0,294.0 Q 302.0,294.0 302.0,299.0 L 302.0,321.0 Q 302.0,326.0 307.0,326.0 L 729.5,326.0 Q 730.0,326.0 730.0,326.5 L 730.0,327.0" fill="none" stroke="#2B4C7E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-2B4C7E-14)"/>
+    <path d="M 190.0,294.0 L 197.0,294.0 Q 202.0,294.0 202.0,299.0 L 202.0,333.0 Q 202.0,338.0 207.0,338.0 L 806.1,338.0 Q 807.0,338.0 807.0,337.1 L 807.0,336.0" fill="none" stroke="#2B4C7E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-2B4C7E-14)"/>
+    <path d="M 832.0,288.0 L 866.0,288.0" fill="none" stroke="#1F1F1F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1F1F1F-17)"/>
+    <path d="M 44.0,547.0 L 78.0,547.0" fill="none" stroke="#7A4A1C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-7A4A1C-18)"/>
+    <path d="M 240.0,547.0 L 274.0,547.0" fill="none" stroke="#1E5F5C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E5F5C-18)"/>
+    <path d="M 442.0,547.0 L 476.0,547.0" fill="none" stroke="#2C6B3F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-2C6B3F-18)"/>
+    <path d="M 658.0,547.0 L 692.0,547.0" fill="none" stroke="#2B4C7E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-2B4C7E-15)"/>
+    <path d="M 1066.0,534.0 L 1066.0,520.0 Q 1066.0,514.0 1072.0,514.0 L 1120.0,514.0 Q 1126.0,514.0 1126.0,508.0 L 1126.0,500.0" fill="none" stroke="#7A4A1C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-7A4A1C-15)"/>
+    <path d="M 1242.0,534.0 L 1242.0,520.0 Q 1242.0,514.0 1236.0,514.0 L 1188.0,514.0 Q 1182.0,514.0 1182.0,508.0 L 1182.0,500.0" fill="none" stroke="#1E5F5C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E5F5C-15)"/>
+    <path d="M 1154.0,466.0 L 1154.0,440.0" fill="none" stroke="#1F1F1F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1F1F1F-15)"/>
+    <path d="M 1154.0,406.0 L 1154.0,380.0" fill="none" stroke="#1F1F1F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1F1F1F-15)"/>
+    <path d="M 1112.0,342.0 L 1112.0,322.0 Q 1112.0,316.0 1106.0,316.0 L 1070.0,316.0 Q 1064.0,316.0 1061.4,310.6 L 1055.0,297.0" fill="none" stroke="#C86D1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-C86D1F-16)"/>
+    <path d="M 1196.0,342.0 L 1196.0,322.0 Q 1196.0,316.0 1202.0,316.0 L 1238.0,316.0 Q 1244.0,316.0 1246.6,310.6 L 1253.0,297.0" fill="none" stroke="#C86D1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-C86D1F-16)"/>
+    <path d="M 1018.0,534.0 L 1018.0,336.0 Q 1018.0,330.0 1024.0,330.0 L 1038.0,330.0 Q 1044.0,330.0 1044.0,324.0 L 1044.0,301.0" fill="none" stroke="#7A4A1C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-7A4A1C-16)"/>
+    <path d="M 1290.0,534.0 L 1290.0,336.0 Q 1290.0,330.0 1284.0,330.0 L 1270.0,330.0 Q 1264.0,330.0 1264.0,324.0 L 1264.0,301.0" fill="none" stroke="#1E5F5C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E5F5C-16)"/>
+    <path d="M 1044.0,271.0 L 1044.0,238.0 Q 1044.0,232.0 1050.0,232.0 L 1139.0,232.0" fill="none" stroke="#7A4A1C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-7A4A1C-16)"/>
+    <path d="M 1264.0,271.0 L 1264.0,238.0 Q 1264.0,232.0 1258.0,232.0 L 1169.0,232.0" fill="none" stroke="#1E5F5C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E5F5C-16)"/>
+    <path d="M 1154.0,217.0 L 1154.0,192.0" fill="none" stroke="#1F1F1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1F1F1F-16)"/>
+    <path d="M 1154.0,152.0 L 1154.0,124.0" fill="none" stroke="#1F1F1F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1F1F1F-16)"/>
+    <path d="M 1154.0,206.0 L 1038.0,206.0 Q 1032.0,206.0 1032.0,200.0 L 1032.0,116.0 Q 1032.0,110.0 1038.0,110.0 L 1140.0,110.0" fill="none" stroke="#555555" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-555555-13)"/>
+    <path d="M 1154.0,96.0 L 1154.0,90.0" fill="none" stroke="#2B4C7E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-2B4C7E-16)"/>
   </g>
   <g id="layer-modules">
-    <rect x="20" y="250" width="64" height="64" rx="4" fill="#F1F5F9" stroke="#334155" stroke-width="1.4"/>
-    <rect x="20.8" y="250.8" width="14.4" height="14.4" fill="#93C5FD" opacity="0.82"/>
-    <rect x="36.8" y="250.8" width="14.4" height="14.4" fill="#60A5FA" opacity="0.82"/>
-    <rect x="52.8" y="250.8" width="14.4" height="14.4" fill="#34D399" opacity="0.82"/>
-    <rect x="68.8" y="250.8" width="14.4" height="14.4" fill="#FBBF24" opacity="0.82"/>
-    <rect x="20.8" y="266.8" width="14.4" height="14.4" fill="#60A5FA" opacity="0.82"/>
-    <rect x="36.8" y="266.8" width="14.4" height="14.4" fill="#3B82F6" opacity="0.82"/>
-    <rect x="52.8" y="266.8" width="14.4" height="14.4" fill="#10B981" opacity="0.82"/>
-    <rect x="68.8" y="266.8" width="14.4" height="14.4" fill="#F59E0B" opacity="0.82"/>
-    <rect x="20.8" y="282.8" width="14.4" height="14.4" fill="#A7F3D0" opacity="0.82"/>
-    <rect x="36.8" y="282.8" width="14.4" height="14.4" fill="#34D399" opacity="0.82"/>
-    <rect x="52.8" y="282.8" width="14.4" height="14.4" fill="#059669" opacity="0.82"/>
-    <rect x="68.8" y="282.8" width="14.4" height="14.4" fill="#FDE68A" opacity="0.82"/>
-    <rect x="20.8" y="298.8" width="14.4" height="14.4" fill="#CBD5E1" opacity="0.82"/>
-    <rect x="36.8" y="298.8" width="14.4" height="14.4" fill="#94A3B8" opacity="0.82"/>
-    <rect x="52.8" y="298.8" width="14.4" height="14.4" fill="#10B981" opacity="0.82"/>
-    <rect x="68.8" y="298.8" width="14.4" height="14.4" fill="#60A5FA" opacity="0.82"/>
-    <rect x="148.0" y="120.0" width="20" height="92" rx="3" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
-    <rect x="148.0" y="382.0" width="20" height="92" rx="3" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
-    <line x1="151.0" y1="470.0" x2="165.0" y2="386.0" stroke="#0D9488" stroke-width="0.9" opacity="0.35"/>
-    <rect x="126.0" y="273.0" width="64.0" height="30.0" rx="14" fill="#E0E7FF" stroke="#4338CA" stroke-width="1.6"/>
-    <text x="158.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#312E81">CSGF 1</text>
-    <rect x="245.0" y="129.0" width="26" height="74" rx="3" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
-    <rect x="245.0" y="391.0" width="26" height="74" rx="3" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
-    <line x1="248.0" y1="461.0" x2="268.0" y2="395.0" stroke="#0D9488" stroke-width="0.9" opacity="0.35"/>
-    <rect x="226.0" y="273.0" width="64.0" height="30.0" rx="14" fill="#E0E7FF" stroke="#4338CA" stroke-width="2.2"/>
-    <text x="258.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#312E81">CSGF 2</text>
-    <rect x="341.0" y="138.0" width="34" height="56" rx="3" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
-    <rect x="341.0" y="400.0" width="34" height="56" rx="3" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
-    <line x1="344.0" y1="452.0" x2="372.0" y2="404.0" stroke="#0D9488" stroke-width="0.9" opacity="0.35"/>
-    <rect x="326.0" y="273.0" width="64.0" height="30.0" rx="14" fill="#E0E7FF" stroke="#4338CA" stroke-width="1.6"/>
-    <text x="358.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#312E81">CSGF 3</text>
-    <rect x="437.0" y="146.0" width="42" height="40" rx="3" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
-    <rect x="437.0" y="408.0" width="42" height="40" rx="3" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
-    <line x1="440.0" y1="444.0" x2="476.0" y2="412.0" stroke="#0D9488" stroke-width="0.9" opacity="0.35"/>
-    <rect x="426.0" y="273.0" width="64.0" height="30.0" rx="14" fill="#E0E7FF" stroke="#4338CA" stroke-width="1.6"/>
-    <text x="458.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#312E81">CSGF 4</text>
-    <rect x="588.0" y="192.0" width="230.0" height="24.0" rx="11" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.0"/>
-    <text x="703.0" y="204.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.4" font-weight="normal" font-style="normal" fill="#1E40AF">Stage Refinement: 2× Up + Concat + 3×3 Conv</text>
-    <rect x="571.0" y="268.0" width="38" height="40" rx="3" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.6"/>
-    <rect x="646.0" y="260.0" width="10" height="56" rx="2" fill="#E0E7FF" stroke="#4338CA" stroke-width="1.4" stroke-dasharray="3,2"/>
-    <rect x="656.0" y="260.0" width="30" height="56" rx="2" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.5"/>
-    <rect x="725.0" y="251.0" width="10" height="74" rx="2" fill="#E0E7FF" stroke="#4338CA" stroke-width="1.4" stroke-dasharray="3,2"/>
-    <rect x="735.0" y="251.0" width="24" height="74" rx="2" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.5"/>
-    <rect x="802.0" y="242.0" width="10" height="92" rx="2" fill="#E0E7FF" stroke="#4338CA" stroke-width="1.4" stroke-dasharray="3,2"/>
-    <rect x="812.0" y="242.0" width="18" height="92" rx="2" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.5"/>
-    <rect x="868" y="255" width="64" height="66" rx="4" fill="#EEF2FF" stroke="#1E3A8A" stroke-width="1.5"/>
-    <path d="M 870,257 L 904,257 L 894,295 L 870,289 Z" fill="#60A5FA" opacity="0.85"/>
-    <path d="M 904,257 L 930,257 L 930,299 L 894,295 Z" fill="#34D399" opacity="0.85"/>
-    <path d="M 870,289 L 894,295 L 930,299 L 930,319 L 870,319 Z" fill="#FBBF24" opacity="0.85"/>
-    <rect x="48" y="567" width="22" height="14" rx="2" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
-    <rect x="244" y="567" width="22" height="14" rx="2" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.3"/>
-    <rect x="446" y="567" width="10" height="14" rx="1.5" fill="#E0E7FF" stroke="#4338CA" stroke-width="1.2" stroke-dasharray="2,1.5"/>
-    <rect x="456" y="567" width="14" height="14" rx="1.5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
-    <rect x="676" y="567" width="28" height="14" rx="7" fill="#E0E7FF" stroke="#4338CA" stroke-width="1.4"/>
-    <rect x="988.0" y="536.0" width="112.0" height="34.0" rx="7" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
-    <text x="1044.0" y="553.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#78350F">Spatial Fspˢ</text>
-    <rect x="1208.0" y="536.0" width="112.0" height="34.0" rx="7" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
-    <text x="1264.0" y="553.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#134E4A">Freq. Ffrˢ</text>
-    <rect x="1090.0" y="468.0" width="128.0" height="30.0" rx="7" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
-    <text x="1154.0" y="483.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1E293B">Channel Concat</text>
-    <rect x="1078.0" y="408.0" width="152.0" height="30.0" rx="7" fill="#EEF2FF" stroke="#4338CA" stroke-width="1.5"/>
-    <text x="1154.0" y="423.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.8" font-weight="normal" font-style="normal" fill="#1E293B">Global Avg. Pool (GAP)</text>
-    <rect x="1070.0" y="344.0" width="168.0" height="34.0" rx="7" fill="#E0E7FF" stroke="#4338CA" stroke-width="1.5"/>
-    <text x="1154.0" y="361.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#312E81">1×1 Conv + Sigmoid (σ)</text>
-    <circle cx="1044.0" cy="286.0" r="13.0" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
-    <text x="1044.0" y="286.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="15" font-weight="bold" font-style="normal" fill="#B45309">×</text>
-    <circle cx="1264.0" cy="286.0" r="13.0" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.4"/>
-    <text x="1264.0" y="286.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="15" font-weight="bold" font-style="normal" fill="#0F766E">×</text>
-    <circle cx="1154.0" cy="232.0" r="13.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
-    <text x="1154.0" y="232.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="16" font-weight="bold" font-style="normal" fill="#1E293B">+</text>
-    <rect x="1056.0" y="154.0" width="196.0" height="36.0" rx="7" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.5"/>
-    <text x="1154.0" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1E3A8A">3×3 Conv + Norm + GELU</text>
-    <circle cx="1154.0" cy="110.0" r="12.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
-    <text x="1154.0" y="110.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="15" font-weight="bold" font-style="normal" fill="#1E293B">+</text>
-    <rect x="1072.0" y="58.0" width="164.0" height="30.0" rx="7" fill="#E0E7FF" stroke="#4338CA" stroke-width="1.8"/>
-    <text x="1154.0" y="73.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#312E81">Fused Skip  Ffuseˢ</text>
+    <rect x="20" y="250" width="64" height="64" rx="3" fill="#F5F5F5" stroke="#1F1F1F" stroke-width="1.4"/>
+    <rect x="20.8" y="250.8" width="14.4" height="14.4" fill="#8FAFD1"/>
+    <rect x="36.8" y="250.8" width="14.4" height="14.4" fill="#6D93BD"/>
+    <rect x="52.8" y="250.8" width="14.4" height="14.4" fill="#79AE96"/>
+    <rect x="68.8" y="250.8" width="14.4" height="14.4" fill="#D9B97E"/>
+    <rect x="20.8" y="266.8" width="14.4" height="14.4" fill="#6D93BD"/>
+    <rect x="36.8" y="266.8" width="14.4" height="14.4" fill="#527AA8"/>
+    <rect x="52.8" y="266.8" width="14.4" height="14.4" fill="#5E997F"/>
+    <rect x="68.8" y="266.8" width="14.4" height="14.4" fill="#C89F5D"/>
+    <rect x="20.8" y="282.8" width="14.4" height="14.4" fill="#A8C8B8"/>
+    <rect x="36.8" y="282.8" width="14.4" height="14.4" fill="#79AE96"/>
+    <rect x="52.8" y="282.8" width="14.4" height="14.4" fill="#4B826A"/>
+    <rect x="68.8" y="282.8" width="14.4" height="14.4" fill="#E2CCA0"/>
+    <rect x="20.8" y="298.8" width="14.4" height="14.4" fill="#C9CFD6"/>
+    <rect x="36.8" y="298.8" width="14.4" height="14.4" fill="#9EA8B3"/>
+    <rect x="52.8" y="298.8" width="14.4" height="14.4" fill="#5E997F"/>
+    <rect x="68.8" y="298.8" width="14.4" height="14.4" fill="#8FAFD1"/>
+    <rect x="148.0" y="120.0" width="20" height="92" rx="2.5" fill="#E9DFC8" stroke="#1F1F1F" stroke-width="1.3"/>
+    <rect x="148.0" y="382.0" width="20" height="92" rx="2.5" fill="#D1E2DF" stroke="#1F1F1F" stroke-width="1.3"/>
+    <line x1="151.0" y1="470.0" x2="165.0" y2="386.0" stroke="#1E5F5C" stroke-width="0.9" opacity="0.4"/>
+    <rect x="126.0" y="274.0" width="64.0" height="28.0" rx="14" fill="#2B4C7E" stroke="#1F1F1F" stroke-width="1.2"/>
+    <text x="158.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#FFFFFF">CSGF 1</text>
+    <rect x="245.0" y="129.0" width="26" height="74" rx="2.5" fill="#E9DFC8" stroke="#1F1F1F" stroke-width="1.3"/>
+    <rect x="245.0" y="391.0" width="26" height="74" rx="2.5" fill="#D1E2DF" stroke="#1F1F1F" stroke-width="1.3"/>
+    <line x1="248.0" y1="461.0" x2="268.0" y2="395.0" stroke="#1E5F5C" stroke-width="0.9" opacity="0.4"/>
+    <rect x="226.0" y="274.0" width="64.0" height="28.0" rx="14" fill="#2B4C7E" stroke="#1F1F1F" stroke-width="2.0"/>
+    <text x="258.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#FFFFFF">CSGF 2</text>
+    <rect x="341.0" y="138.0" width="34" height="56" rx="2.5" fill="#E9DFC8" stroke="#1F1F1F" stroke-width="1.3"/>
+    <rect x="341.0" y="400.0" width="34" height="56" rx="2.5" fill="#D1E2DF" stroke="#1F1F1F" stroke-width="1.3"/>
+    <line x1="344.0" y1="452.0" x2="372.0" y2="404.0" stroke="#1E5F5C" stroke-width="0.9" opacity="0.4"/>
+    <rect x="326.0" y="274.0" width="64.0" height="28.0" rx="14" fill="#2B4C7E" stroke="#1F1F1F" stroke-width="1.2"/>
+    <text x="358.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#FFFFFF">CSGF 3</text>
+    <rect x="437.0" y="146.0" width="42" height="40" rx="2.5" fill="#E9DFC8" stroke="#1F1F1F" stroke-width="1.3"/>
+    <rect x="437.0" y="408.0" width="42" height="40" rx="2.5" fill="#D1E2DF" stroke="#1F1F1F" stroke-width="1.3"/>
+    <line x1="440.0" y1="444.0" x2="476.0" y2="412.0" stroke="#1E5F5C" stroke-width="0.9" opacity="0.4"/>
+    <rect x="426.0" y="274.0" width="64.0" height="28.0" rx="14" fill="#2B4C7E" stroke="#1F1F1F" stroke-width="1.2"/>
+    <text x="458.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#FFFFFF">CSGF 4</text>
+    <rect x="588.0" y="192.0" width="230.0" height="24.0" rx="11" fill="#F4F5F6" stroke="#999999" stroke-width="1.0"/>
+    <text x="703.0" y="204.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.4" font-weight="normal" font-style="normal" fill="#333333">Stage Refinement: 2× Up + Concat + 3×3 Conv</text>
+    <rect x="571.0" y="268.0" width="38" height="40" rx="2.5" fill="#C5D9EC" stroke="#1F1F1F" stroke-width="1.4"/>
+    <rect x="646.0" y="260.0" width="10" height="56" rx="1.5" fill="#FFFFFF" stroke="#2B4C7E" stroke-width="1.3" stroke-dasharray="3,2"/>
+    <rect x="656.0" y="260.0" width="30" height="56" rx="1.5" fill="#C5D9EC" stroke="#1F1F1F" stroke-width="1.35"/>
+    <rect x="725.0" y="251.0" width="10" height="74" rx="1.5" fill="#FFFFFF" stroke="#2B4C7E" stroke-width="1.3" stroke-dasharray="3,2"/>
+    <rect x="735.0" y="251.0" width="24" height="74" rx="1.5" fill="#C5D9EC" stroke="#1F1F1F" stroke-width="1.35"/>
+    <rect x="802.0" y="242.0" width="10" height="92" rx="1.5" fill="#FFFFFF" stroke="#2B4C7E" stroke-width="1.3" stroke-dasharray="3,2"/>
+    <rect x="812.0" y="242.0" width="18" height="92" rx="1.5" fill="#C5D9EC" stroke="#1F1F1F" stroke-width="1.35"/>
+    <rect x="868" y="255" width="64" height="66" rx="3" fill="#F5F5F5" stroke="#1F1F1F" stroke-width="1.4"/>
+    <path d="M 870,257 L 904,257 L 894,295 L 870,289 Z" fill="#6D93BD"/>
+    <path d="M 904,257 L 930,257 L 930,299 L 894,295 Z" fill="#6AA58B"/>
+    <path d="M 870,289 L 894,295 L 930,299 L 930,319 L 870,319 Z" fill="#D9B26F"/>
+    <rect x="48" y="567" width="22" height="14" rx="2" fill="#E9DFC8" stroke="#1F1F1F" stroke-width="1.2"/>
+    <rect x="244" y="567" width="22" height="14" rx="2" fill="#D1E2DF" stroke="#1F1F1F" stroke-width="1.2"/>
+    <rect x="446" y="567" width="10" height="14" rx="1.5" fill="#FFFFFF" stroke="#2B4C7E" stroke-width="1.2" stroke-dasharray="2,1.5"/>
+    <rect x="456" y="567" width="14" height="14" rx="1.5" fill="#C5D9EC" stroke="#1F1F1F" stroke-width="1.2"/>
+    <rect x="676" y="567" width="28" height="14" rx="7" fill="#2B4C7E" stroke="#1F1F1F" stroke-width="1.2"/>
+    <rect x="988.0" y="536.0" width="112.0" height="34.0" rx="6" fill="#E9DFC8" stroke="#1F1F1F" stroke-width="1.3"/>
+    <text x="1044.0" y="553.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1F1F1F">Spatial Fspˢ</text>
+    <rect x="1208.0" y="536.0" width="112.0" height="34.0" rx="6" fill="#D1E2DF" stroke="#1F1F1F" stroke-width="1.3"/>
+    <text x="1264.0" y="553.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1F1F1F">Freq. Ffrˢ</text>
+    <rect x="1090.0" y="468.0" width="128.0" height="30.0" rx="6" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="1.3"/>
+    <text x="1154.0" y="483.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#1F1F1F">Channel Concat</text>
+    <rect x="1078.0" y="408.0" width="152.0" height="30.0" rx="6" fill="#F4F5F6" stroke="#1F1F1F" stroke-width="1.3"/>
+    <text x="1154.0" y="423.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.8" font-weight="normal" font-style="normal" fill="#1F1F1F">Global Avg. Pool (GAP)</text>
+    <rect x="1068.0" y="344.0" width="172.0" height="34.0" rx="6" fill="#2B4C7E" stroke="#1F1F1F" stroke-width="1.4"/>
+    <text x="1154.0" y="361.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#FFFFFF">1×1 Conv + Sigmoid (σ)</text>
+    <circle cx="1044.0" cy="286.0" r="13.0" fill="#FDF3E7" stroke="#C86D1F" stroke-width="1.4"/>
+    <text x="1044.0" y="286.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="15" font-weight="bold" font-style="normal" fill="#C86D1F">×</text>
+    <circle cx="1264.0" cy="286.0" r="13.0" fill="#FDF3E7" stroke="#C86D1F" stroke-width="1.4"/>
+    <text x="1264.0" y="286.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="15" font-weight="bold" font-style="normal" fill="#C86D1F">×</text>
+    <circle cx="1154.0" cy="232.0" r="13.0" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="1.4"/>
+    <text x="1154.0" y="232.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="16" font-weight="bold" font-style="normal" fill="#1F1F1F">+</text>
+    <rect x="1056.0" y="154.0" width="196.0" height="36.0" rx="6" fill="#F4F5F6" stroke="#1F1F1F" stroke-width="1.3"/>
+    <text x="1154.0" y="172.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="normal" font-style="normal" fill="#1F1F1F">3×3 Conv + Norm + GELU</text>
+    <circle cx="1154.0" cy="110.0" r="12.0" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="1.4"/>
+    <text x="1154.0" y="110.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="15" font-weight="bold" font-style="normal" fill="#1F1F1F">+</text>
+    <rect x="1070.0" y="58.0" width="168.0" height="30.0" rx="6" fill="#E6ECF5" stroke="#2B4C7E" stroke-width="1.8"/>
+    <text x="1154.0" y="73.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#2B4C7E">Fused Skip  Ffuseˢ</text>
   </g>
   <g id="layer-annotations">
-    <text x="468.0" y="22.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#0F172A">(a) Dual-Branch Multi-Scale Spectral–Spatial Architecture (MS²F-Net)</text>
-    <text x="1154.0" y="22.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#312E81">(b) Cross-Scale Gated Fusion (CSGF)</text>
-    <text x="52.0" y="330.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1E293B">Input Image</text>
-    <text x="52.0" y="345.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#475569">H × W × 3</text>
-    <text x="158.0" y="54.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#334155">Stage 1</text>
-    <text x="158.0" y="68.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.8" font-weight="normal" font-style="italic" fill="#475569">H/4×W/4×C</text>
-    <text x="158.0" y="166.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#78350F">C</text>
-    <text x="158.0" y="111.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#92400E">Fsp¹</text>
-    <text x="158.0" y="428.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#134E4A">C</text>
-    <text x="158.0" y="484.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#115E59">Ffr¹</text>
-    <text x="206.5" y="155.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#B45309">↓2×</text>
-    <text x="206.5" y="417.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#0F766E">↓2×</text>
-    <text x="258.0" y="54.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#334155">Stage 2</text>
-    <text x="258.0" y="68.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.8" font-weight="normal" font-style="italic" fill="#475569">H/8×W/8×2C</text>
-    <text x="258.0" y="166.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#78350F">2C</text>
-    <text x="258.0" y="120.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#92400E">Fsp²</text>
-    <text x="258.0" y="428.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#134E4A">2C</text>
-    <text x="258.0" y="475.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#115E59">Ffr²</text>
-    <text x="306.0" y="155.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#B45309">↓2×</text>
-    <text x="306.0" y="417.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#0F766E">↓2×</text>
-    <text x="358.0" y="54.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#334155">Stage 3</text>
-    <text x="358.0" y="68.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.8" font-weight="normal" font-style="italic" fill="#475569">H/16×W/16×4C</text>
-    <text x="358.0" y="166.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#78350F">4C</text>
-    <text x="358.0" y="129.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#92400E">Fsp³</text>
-    <text x="358.0" y="428.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#134E4A">4C</text>
-    <text x="358.0" y="466.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#115E59">Ffr³</text>
-    <text x="406.0" y="155.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#B45309">↓2×</text>
-    <text x="406.0" y="417.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#0F766E">↓2×</text>
-    <text x="458.0" y="54.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#334155">Stage 4</text>
-    <text x="458.0" y="68.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.8" font-weight="normal" font-style="italic" fill="#475569">H/32×W/32×8C</text>
-    <text x="458.0" y="166.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#78350F">8C</text>
-    <text x="458.0" y="137.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#92400E">Fsp⁴</text>
-    <text x="458.0" y="428.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#134E4A">8C</text>
-    <text x="458.0" y="458.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#115E59">Ffr⁴</text>
-    <text x="92.0" y="214.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#475569" transform="rotate(-90 92.0 214.0)">Stem</text>
-    <text x="522.0" y="275.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.8" font-weight="normal" font-style="italic" fill="#312E81">Ffuse⁴</text>
-    <text x="590.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10" font-weight="bold" font-style="normal" fill="#1E3A8A">8C</text>
-    <text x="590.0" y="256.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#1E3A8A">Bottleneck</text>
-    <text x="627.5" y="275.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#15803D">↑2×</text>
-    <text x="671.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#1E3A8A">4C</text>
-    <text x="666.0" y="249.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#475569">H/16</text>
-    <text x="705.5" y="275.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#15803D">↑2×</text>
-    <text x="747.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#1E3A8A">2C</text>
-    <text x="742.0" y="240.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#475569">H/8</text>
-    <text x="780.5" y="275.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#15803D">↑2×</text>
-    <text x="821.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#1E3A8A">C</text>
-    <text x="816.0" y="231.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#475569">H/4</text>
-    <text x="702.0" y="386.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="normal" font-style="italic" fill="#3730A3">Multi-Scale Fused Skip Concatenations (s = 1, 2, 3)</text>
-    <text x="900.0" y="241.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#0F766E">1×1 + Up</text>
-    <text x="900.0" y="337.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1E293B">Seg. Map</text>
-    <text x="900.0" y="352.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#475569">H × W × K</text>
-    <text x="86.0" y="547.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#334155">Spatial DW-Conv + ↓2×</text>
-    <text x="282.0" y="547.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#334155">Spectral FFT-Mix + ↓2×</text>
-    <text x="484.0" y="547.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#334155">Up-Conv 2× + 3×3 Refine</text>
-    <text x="700.0" y="547.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#334155">Fused Skip Connection</text>
-    <text x="80.0" y="574.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#334155">Spatial Feature Map</text>
-    <text x="276.0" y="574.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#334155">Frequency Feature Map</text>
-    <text x="480.0" y="574.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#334155">Skip Concatenated Decoder Tensor</text>
-    <text x="712.0" y="574.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#312E81">CSGF Bridge (Expanded →)</text>
-    <text x="1080.0" y="305.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.2" font-weight="bold" font-style="italic" fill="#312E81">w_sp</text>
-    <text x="1228.0" y="305.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.2" font-weight="bold" font-style="italic" fill="#312E81">w_fr</text>
-    <text x="1020.0" y="158.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#475569" transform="rotate(-90 1020.0 158.0)">Residual</text>
+    <text x="468.0" y="22.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#1F1F1F">(a) Dual-Branch Multi-Scale Spectral–Spatial Architecture (MS²F-Net)</text>
+    <text x="1154.0" y="22.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#2B4C7E">(b) Cross-Scale Gated Fusion (CSGF)</text>
+    <text x="52.0" y="330.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1F1F1F">Input Image</text>
+    <text x="52.0" y="345.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#555555">H × W × 3</text>
+    <text x="158.0" y="54.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#1F1F1F">Stage 1</text>
+    <text x="158.0" y="68.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.8" font-weight="normal" font-style="italic" fill="#555555">H/4×W/4×C</text>
+    <text x="158.0" y="166.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#1F1F1F">C</text>
+    <text x="158.0" y="111.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#555555">Fsp¹</text>
+    <text x="158.0" y="428.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#1F1F1F">C</text>
+    <text x="158.0" y="484.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#555555">Ffr¹</text>
+    <text x="206.5" y="155.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#7A4A1C">↓2×</text>
+    <text x="206.5" y="417.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#1E5F5C">↓2×</text>
+    <text x="258.0" y="54.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#1F1F1F">Stage 2</text>
+    <text x="258.0" y="68.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.8" font-weight="normal" font-style="italic" fill="#555555">H/8×W/8×2C</text>
+    <text x="258.0" y="166.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#1F1F1F">2C</text>
+    <text x="258.0" y="120.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#555555">Fsp²</text>
+    <text x="258.0" y="428.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#1F1F1F">2C</text>
+    <text x="258.0" y="475.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#555555">Ffr²</text>
+    <text x="306.0" y="155.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#7A4A1C">↓2×</text>
+    <text x="306.0" y="417.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#1E5F5C">↓2×</text>
+    <text x="358.0" y="54.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#1F1F1F">Stage 3</text>
+    <text x="358.0" y="68.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.8" font-weight="normal" font-style="italic" fill="#555555">H/16×W/16×4C</text>
+    <text x="358.0" y="166.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#1F1F1F">4C</text>
+    <text x="358.0" y="129.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#555555">Fsp³</text>
+    <text x="358.0" y="428.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#1F1F1F">4C</text>
+    <text x="358.0" y="466.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#555555">Ffr³</text>
+    <text x="406.0" y="155.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#7A4A1C">↓2×</text>
+    <text x="406.0" y="417.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#1E5F5C">↓2×</text>
+    <text x="458.0" y="54.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#1F1F1F">Stage 4</text>
+    <text x="458.0" y="68.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.8" font-weight="normal" font-style="italic" fill="#555555">H/32×W/32×8C</text>
+    <text x="458.0" y="166.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#1F1F1F">8C</text>
+    <text x="458.0" y="137.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#555555">Fsp⁴</text>
+    <text x="458.0" y="428.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#1F1F1F">8C</text>
+    <text x="458.0" y="458.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#555555">Ffr⁴</text>
+    <text x="92.0" y="214.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#555555" transform="rotate(-90 92.0 214.0)">Stem</text>
+    <text x="522.0" y="275.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.8" font-weight="normal" font-style="italic" fill="#2B4C7E">Ffuse⁴</text>
+    <text x="590.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10" font-weight="bold" font-style="normal" fill="#1F1F1F">8C</text>
+    <text x="590.0" y="256.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#1F1F1F">Bottleneck</text>
+    <text x="627.5" y="275.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#2C6B3F">↑2×</text>
+    <text x="671.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#1F1F1F">4C</text>
+    <text x="666.0" y="249.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#555555">H/16</text>
+    <text x="705.5" y="275.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#2C6B3F">↑2×</text>
+    <text x="747.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#1F1F1F">2C</text>
+    <text x="742.0" y="240.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#555555">H/8</text>
+    <text x="780.5" y="275.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#2C6B3F">↑2×</text>
+    <text x="821.0" y="288.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#1F1F1F">C</text>
+    <text x="816.0" y="231.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#555555">H/4</text>
+    <text x="702.0" y="386.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="normal" font-style="italic" fill="#2B4C7E">Multi-Scale Fused Skip Concatenations (s = 1, 2, 3)</text>
+    <text x="900.0" y="241.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#1F1F1F">1×1 + Up</text>
+    <text x="900.0" y="337.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1F1F1F">Seg. Map</text>
+    <text x="900.0" y="352.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#555555">H × W × K</text>
+    <text x="86.0" y="547.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1F1F1F">Spatial DW-Conv + ↓2×</text>
+    <text x="282.0" y="547.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1F1F1F">Spectral FFT-Mix + ↓2×</text>
+    <text x="484.0" y="547.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1F1F1F">Up-Conv 2× + 3×3 Refine</text>
+    <text x="700.0" y="547.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1F1F1F">Fused Skip Connection</text>
+    <text x="80.0" y="574.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1F1F1F">Spatial Feature Map</text>
+    <text x="276.0" y="574.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1F1F1F">Frequency Feature Map</text>
+    <text x="480.0" y="574.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1F1F1F">Skip Concatenated Decoder Tensor</text>
+    <text x="712.0" y="574.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#2B4C7E">CSGF Bridge (Core Innovation →)</text>
+    <text x="1080.0" y="305.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.5" font-weight="bold" font-style="italic" fill="#C86D1F">w_sp</text>
+    <text x="1228.0" y="305.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.5" font-weight="bold" font-style="italic" fill="#C86D1F">w_fr</text>
+    <text x="1020.0" y="158.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#555555" transform="rotate(-90 1020.0 158.0)">Residual</text>
   </g>
 </svg>

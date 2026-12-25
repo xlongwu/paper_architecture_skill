@@ -42,8 +42,8 @@ class SvgCanvas:
             "annotations": [],
         }
         self._marker_ids: set[str] = set()
-        self.ensure_arrow_marker("arrow-dark", "#1E293B")
-        self.ensure_arrow_marker("arrow-muted", "#64748B")
+        self.ensure_arrow_marker("arrow-dark", "#1A1A1A")
+        self.ensure_arrow_marker("arrow-muted", "#666666")
 
     def add_def(self, svg_snippet: str) -> None:
         self._defs.append(svg_snippet)
@@ -121,14 +121,14 @@ class SvgCanvas:
         w: float,
         h: float,
         title: str = "",
-        fill: str = "#F8FAFC",
-        stroke: str = "#64748B",
-        stroke_width: float = 1.5,
-        rx: float = 10,
+        fill: str = "none",
+        stroke: str = "#555555",
+        stroke_width: float = 1.3,
+        rx: float = 8,
         dashed: bool = True,
         title_pos: str = "top-left",
         title_size: float = 12,
-        title_fill: str = "#1E293B",
+        title_fill: str = "#1A1A1A",
         badge: str = "",
         layer: str = "containers",
     ) -> None:
@@ -156,12 +156,12 @@ class SvgCanvas:
         w: float,
         h: float,
         label: str | Sequence[str],
-        fill: str = "#E8F1FA",
-        stroke: str = "#2B6CB0",
-        stroke_width: float = 1.5,
-        rx: float = 7,
+        fill: str = "#F4F5F6",
+        stroke: str = "#222222",
+        stroke_width: float = 1.3,
+        rx: float = 6,
         font_size: float = 12,
-        text_fill: str = "#1E293B",
+        text_fill: str = "#1A1A1A",
         bold: bool = False,
         sublabel: str = "",
         opacity: float = 1.0,

@@ -25,7 +25,8 @@ Do **not** use for experimental result plots (bar/line/scatter charts) or statis
 1. **Truthful to the model**: Represent actual inputs, outputs, compute modules, dataflow, tensor semantics, and core innovations. Never fabricate modules, connections, or equations; flag genuine structural ambiguities explicitly.
 2. **Design transfer, not template cloning**: Retrieve 2–5 complementary references and **actually view their PNGs** before designing. Combine strong elements across different papers (e.g., macro layout from one, graph/matrix visual from another, color restraint from a third) into an original figure tailored to the target model.
 3. **Technical richness over generic flowcharts**: Use domain-meaningful primitives (proportional feature bars, 3D cuboids, waveforms, token strips, graphs, attention heatmaps/masks, router histograms, trapezoids, continuous ODE curves) instead of uniform rectangles and straight arrows.
-4. **Mandatory visual verification**: Never deliver uninspected SVG/TikZ code. Always run static validation, render to PNG, **view the PNG directly**, and iterate until zero overlaps, clipping, or routing flaws remain.
+4. **Scientific color strategy, never AI/Web-UI templates**: Avoid Tailwind CSS / Web-UI palettes, blue-purple gradients, uniform macaron colors, or giving every module a uniform light-fill + same-hue dark border. Derive color area ratio, value/saturation contrast, fill-to-stroke relationship, and localized emphasis from the inspected reference figures so visual weight matches structural importance.
+5. **Mandatory visual verification**: Never deliver uninspected SVG/TikZ code. Always run static validation, render to PNG, **view the PNG directly**, and iterate until zero overlaps, clipping, routing flaws, or AI-template styling remain.
 
 ## Progressive Resource Map (Load On Demand Only)
 
@@ -36,8 +37,8 @@ Do **not** load all 30 reference figures or every reference doc on every run. Lo
 | Parsing code, Methods, configs, or sketches into a clean spec | `references/architecture-semantics.md` |
 | Searching the 30-figure library by architecture, flow, or visual element | Run `scripts/search_references.py` (reads `references/reference-index.json`) |
 | Composing cross-model layout & visual patterns | `references/design-patterns.md` (load matching pattern sections) |
-| Visual hierarchy, typography, spacing & anti-flowchart guidance | `references/visual-guidelines.md` |
-| Color palettes extracted from reference papers | `assets/palettes/academic-palettes.json` |
+| Visual hierarchy, scientific color strategy, typography & anti-flowchart guidance | `references/visual-guidelines.md` |
+| Non-prescriptive paper color strategies (fill/stroke & area ratios) | `assets/palettes/academic-palettes.json` |
 | Optional Python SVG primitives (composable, non-rigid) | `assets/components/svg_primitives.py` |
 | Static geometry check + PNG/PDF rendering | `scripts/validate_diagram.py`, `scripts/render_preview.py` |
 | Final delivery rubric | `references/quality-checklist.md` |
@@ -70,7 +71,7 @@ Select **2–5 complementary references** and **open their PNG files directly** 
 Consult relevant sections of `references/design-patterns.md`, `references/visual-guidelines.md`, and `assets/palettes/academic-palettes.json` as needed. Decide:
 - **Canvas size & aspect ratio**: Single-column (`~560–720 px` wide) vs double-column (`~1050–1420 px` wide).
 - **Macro layout & expansion strategy**: Horizontal pipeline, vertical stack, U-shape, split-panel macro+micro, macro-left + dual-micro right, or hub-and-spoke.
-- **Visual encodings**: Assign 3–6 calm semantic colors (or monochrome boxes + colored wires), define arrow/dash semantics, and choose domain-appropriate graphic primitives.
+- **Scientific color & visual encodings**: Design a model-specific color strategy informed by the inspected reference PNGs—decide neutral-vs-accent area ratio, fill-to-stroke relationship (e.g., uniform dark/black stroke, borderless flat fills, or monochrome boxes + colored wires), and semantic roles so ordinary layers visually recede and core innovations stand out. Do not force the model into a preset palette or uniform tinted-card styling.
 - **Coordinate plan**: Lay out major panel bounding boxes and wire channels on paper/comments before writing drawing code to prevent collisions and wire crossings.
 
 ### Stage 4: Vector Drawing
@@ -93,6 +94,7 @@ Keep coordinates parameterized in the generator script so layout adjustments dur
    - Structural faithfulness (zero missing/wrong arrows or invented modules).
    - Zero text-box overflow, label-wire collisions, clipped edges, or cramped spacing.
    - Clean arrow terminations, minimal crossings, balanced whitespace, and print-scale legibility.
+   - Authentic academic color aesthetic: verify color semantics, visual hierarchy, color area ratio, and text contrast; if the figure looks like an AI template, Web-UI dashboard, or commercial infographic, rethink the overall color strategy rather than swapping individual HEX values.
 
 ### Stage 6: Iterative Refinement & Delivery
 Fix every defect spotted during Stage 5 in the source script/SVG, re-run validation + `render_preview.py --all`, and visually re-verify the updated PNG.

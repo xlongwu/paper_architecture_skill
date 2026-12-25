@@ -1,247 +1,244 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1360" height="708" viewBox="0 0 1360 708">
   <defs>
-    <marker id="arrow-dark" viewBox="0 0 8.0 8.0" refX="6.8" refY="4.0" markerWidth="8.0" markerHeight="8.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.0 4.00 L 0 7.60 z" fill="#1E293B"/></marker>
-    <marker id="arrow-muted" viewBox="0 0 8.0 8.0" refX="6.8" refY="4.0" markerWidth="8.0" markerHeight="8.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.0 4.00 L 0 7.60 z" fill="#64748B"/></marker>
-    <marker id="arr-475569-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#475569"/></marker>
-    <marker id="arr-059669-22" viewBox="0 0 9.9 9.9" refX="8.4" refY="5.0" markerWidth="9.9" markerHeight="9.9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.50 L 9.9 4.95 L 0 9.41 z" fill="#059669"/></marker>
-    <marker id="arr-047857-18" viewBox="0 0 8.1 8.1" refX="6.9" refY="4.0" markerWidth="8.1" markerHeight="8.1" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.1 4.05 L 0 7.70 z" fill="#047857"/></marker>
-    <marker id="arr-1E293B-13" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#1E293B"/></marker>
-    <marker id="arr-1E293B-17" viewBox="0 0 7.6 7.6" refX="6.5" refY="3.8" markerWidth="7.6" markerHeight="7.6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.38 L 7.6 3.82 L 0 7.27 z" fill="#1E293B"/></marker>
-    <marker id="arr-1D4ED8-18" viewBox="0 0 8.1 8.1" refX="6.9" refY="4.0" markerWidth="8.1" markerHeight="8.1" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.1 4.05 L 0 7.70 z" fill="#1D4ED8"/></marker>
-    <marker id="arr-334155-13" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#334155"/></marker>
-    <marker id="arr-DC2626-17" viewBox="0 0 7.6 7.6" refX="6.5" refY="3.8" markerWidth="7.6" markerHeight="7.6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.38 L 7.6 3.82 L 0 7.27 z" fill="#DC2626"/></marker>
-    <marker id="arr-D97706-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#D97706"/></marker>
-    <marker id="arr-0284C7-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#0284C7"/></marker>
-    <marker id="arr-1E293B-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#1E293B"/></marker>
-    <marker id="arr-15803D-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#15803D"/></marker>
-    <marker id="arr-0F766E-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#0F766E"/></marker>
-    <marker id="arr-1E293B-16" viewBox="0 0 7.2 7.2" refX="6.1" refY="3.6" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.36 L 7.2 3.60 L 0 6.84 z" fill="#1E293B"/></marker>
-    <marker id="arr-DC2626-18" viewBox="0 0 8.1 8.1" refX="6.9" refY="4.0" markerWidth="8.1" markerHeight="8.1" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.1 4.05 L 0 7.70 z" fill="#DC2626"/></marker>
-    <marker id="arr-4F46E5-17" viewBox="0 0 7.6 7.6" refX="6.5" refY="3.8" markerWidth="7.6" markerHeight="7.6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.38 L 7.6 3.82 L 0 7.27 z" fill="#4F46E5"/></marker>
+    <marker id="arrow-dark" viewBox="0 0 8.0 8.0" refX="6.8" refY="4.0" markerWidth="8.0" markerHeight="8.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.0 4.00 L 0 7.60 z" fill="#1A1A1A"/></marker>
+    <marker id="arrow-muted" viewBox="0 0 8.0 8.0" refX="6.8" refY="4.0" markerWidth="8.0" markerHeight="8.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.0 4.00 L 0 7.60 z" fill="#666666"/></marker>
+    <marker id="arr-444444-14" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#444444"/></marker>
+    <marker id="arr-2B8A5E-23" viewBox="0 0 10.3 10.3" refX="8.8" refY="5.2" markerWidth="10.3" markerHeight="10.3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.52 L 10.3 5.17 L 0 9.83 z" fill="#2B8A5E"/></marker>
+    <marker id="arr-1A5E3F-18" viewBox="0 0 8.1 8.1" refX="6.9" refY="4.0" markerWidth="8.1" markerHeight="8.1" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.1 4.05 L 0 7.70 z" fill="#1A5E3F"/></marker>
+    <marker id="arr-1E1E1E-12" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#1E1E1E"/></marker>
+    <marker id="arr-1E1E1E-16" viewBox="0 0 7.2 7.2" refX="6.1" refY="3.6" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.36 L 7.2 3.60 L 0 6.84 z" fill="#1E1E1E"/></marker>
+    <marker id="arr-264B8A-18" viewBox="0 0 8.1 8.1" refX="6.9" refY="4.0" markerWidth="8.1" markerHeight="8.1" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.1 4.05 L 0 7.70 z" fill="#264B8A"/></marker>
+    <marker id="arr-C93B3B-16" viewBox="0 0 7.2 7.2" refX="6.1" refY="3.6" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.36 L 7.2 3.60 L 0 6.84 z" fill="#C93B3B"/></marker>
+    <marker id="arr-A66E1F-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#A66E1F"/></marker>
+    <marker id="arr-3A6B9C-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#3A6B9C"/></marker>
+    <marker id="arr-1E1E1E-14" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#1E1E1E"/></marker>
+    <marker id="arr-1E1E1E-15" viewBox="0 0 7.0 7.0" refX="6.0" refY="3.5" markerWidth="7.0" markerHeight="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.35 L 7.0 3.50 L 0 6.65 z" fill="#1E1E1E"/></marker>
+    <marker id="arr-C93B3B-18" viewBox="0 0 8.1 8.1" refX="6.9" refY="4.0" markerWidth="8.1" markerHeight="8.1" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.40 L 8.1 4.05 L 0 7.70 z" fill="#C93B3B"/></marker>
+    <marker id="arr-264B8A-17" viewBox="0 0 7.6 7.6" refX="6.5" refY="3.8" markerWidth="7.6" markerHeight="7.6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0.38 L 7.6 3.82 L 0 7.27 z" fill="#264B8A"/></marker>
   </defs>
   <rect width="1360" height="708" fill="#FFFFFF"/>
   <g id="layer-containers">
-    <rect x="20.0" y="44.0" width="178.0" height="294.0" rx="10" fill="#F8FAFC" stroke="#64748B" stroke-width="1.3"/>
-    <text x="32.0" y="60.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1E293B">Irregular Sensor Series</text>
-    <rect x="218.0" y="44.0" width="416.0" height="294.0" rx="10" fill="#F0FDF4" stroke="#059669" stroke-width="1.4" stroke-dasharray="6,4"/>
-    <text x="230.0" y="60.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#065F46">Reverse Graph ODE-RNN Encoder (tₖ → t₀)</text>
-    <rect x="750.0" y="44.0" width="406.0" height="294.0" rx="10" fill="#FFF8F8" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="6,4"/>
-    <text x="762.0" y="60.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#991B1B">Forward Graph Neural ODE Decoder</text>
-    <rect x="994" y="72" width="152" height="248" rx="6" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.0" stroke-dasharray="4,3"/>
-    <rect x="806.0" y="108.0" width="330.0" height="106.0" rx="9" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="6,4"/>
-    <text x="971.0" y="124.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.4" font-weight="bold" font-style="normal" fill="#991B1B">ODESolve( f_θ(Z(t), G),  Z₀,  (t₀…tₘ) )</text>
-    <rect x="1176.0" y="44.0" width="164.0" height="294.0" rx="10" fill="#F8FAFC" stroke="#64748B" stroke-width="1.3"/>
-    <text x="1188.0" y="60.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1E293B">Continuous Forecast</text>
-    <rect x="20.0" y="392.0" width="1320.0" height="296.0" rx="12" fill="#FAFBFD" stroke="#334155" stroke-width="1.6"/>
-    <text x="32.0" y="408.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#0F172A">(b) Micro Expansion: Graph-Biased ODE Vector Field  dZ/dt = f_θ(Z(t), G)</text>
-    <rect x="1046.0" y="428.0" width="272.0" height="236.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="1182.0" y="650.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#334155">Sensor Topology Graph G = (V, E)</text>
+    <rect x="20.0" y="44.0" width="178.0" height="294.0" rx="7" fill="#FFFFFF" stroke="#999999" stroke-width="1.1"/>
+    <text x="32.0" y="60.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1E1E1E">Irregular Sensor Series</text>
+    <rect x="218.0" y="44.0" width="416.0" height="294.0" rx="8" fill="#FFFFFF" stroke="#888888" stroke-width="1.2" stroke-dasharray="6,4"/>
+    <text x="230.0" y="60.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#1E1E1E">Reverse Graph ODE-RNN Encoder (tₖ → t₀)</text>
+    <rect x="750.0" y="44.0" width="406.0" height="294.0" rx="8" fill="#FFFFFF" stroke="#888888" stroke-width="1.2" stroke-dasharray="6,4"/>
+    <text x="762.0" y="60.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#1E1E1E">Forward Graph Neural ODE Decoder</text>
+    <rect x="994" y="72" width="152" height="248" rx="5" fill="#F7F4F2" stroke="#D5C9C2" stroke-width="1.0" stroke-dasharray="4,3"/>
+    <rect x="806.0" y="108.0" width="330.0" height="106.0" rx="8" fill="none" stroke="#C93B3B" stroke-width="1.35" stroke-dasharray="6,4"/>
+    <text x="971.0" y="124.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.4" font-weight="bold" font-style="normal" fill="#C93B3B">ODESolve( f_θ(Z(t), G),  Z₀,  (t₀…tₘ) )</text>
+    <rect x="1176.0" y="44.0" width="164.0" height="294.0" rx="7" fill="#FFFFFF" stroke="#999999" stroke-width="1.1"/>
+    <text x="1188.0" y="60.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1E1E1E">Continuous Forecast</text>
+    <rect x="20.0" y="392.0" width="1320.0" height="296.0" rx="8" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.4"/>
+    <text x="32.0" y="408.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#1E1E1E">(b) Micro Expansion: Graph-Biased ODE Vector Field  dZ/dt = f_θ(Z(t), G)</text>
+    <rect x="1046.0" y="428.0" width="272.0" height="236.0" rx="7" fill="#FFFFFF" stroke="#BBBBBB" stroke-width="1.1"/>
+    <text x="1182.0" y="650.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#1E1E1E">Sensor Topology Graph G = (V, E)</text>
   </g>
   <g id="layer-wires">
-    <path d="M 610.0,304.0 L 236.0,304.0" fill="none" stroke="#475569" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-475569-15)"/>
-    <path d="M 275.0,148.0 C 287.0,128.0 306.8,148.0 323.0,128.0" fill="none" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M 326.0,128.0 L 326.0,169.0" fill="none" stroke="#047857" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-047857-18)"/>
-    <path d="M 335.0,180.0 C 358.9,160.0 389.9,208.0 417.0,188.0" fill="none" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M 420.0,188.0 L 420.0,149.0" fill="none" stroke="#047857" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-047857-18)"/>
-    <path d="M 429.0,138.0 C 457.8,118.0 493.4,138.0 525.0,118.0" fill="none" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M 528.0,118.0 L 528.0,163.0" fill="none" stroke="#047857" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-047857-18)"/>
-    <path d="M 537.0,174.0 C 551.8,154.0 574.2,206.0 593.0,186.0" fill="none" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M 596.0,186.0 L 596.0,139.0" fill="none" stroke="#047857" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-047857-18)"/>
-    <path d="M 266.0,255.0 L 266.0,160.0" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E293B-13)"/>
-    <path d="M 326.0,263.0 L 326.0,192.0" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E293B-13)"/>
-    <path d="M 420.0,241.0 L 420.0,150.0" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E293B-13)"/>
-    <path d="M 528.0,261.0 L 528.0,186.0" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E293B-13)"/>
-    <path d="M 596.0,251.0 L 596.0,140.0" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E293B-13)"/>
-    <path d="M 200.0,190.0 L 216.0,190.0" fill="none" stroke="#1E293B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E293B-17)"/>
-    <path d="M 608.0,128.0 L 630.0,128.0 Q 636.0,128.0 636.0,134.0 L 636.0,160.0 Q 636.0,166.0 642.0,166.0 L 656.0,166.0" fill="none" stroke="#1D4ED8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1D4ED8-18)"/>
-    <path d="M 768.0,304.0 L 1140.0,304.0" fill="none" stroke="#475569" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-475569-15)"/>
-    <path d="M 776,172 C 804,142 828,144 854,158 C 888,176 916,196 950,180 C 982,164 1004,138 1034,156 C 1064,172 1088,188 1114,174" fill="none" stroke="#EF4444" stroke-width="2.6" stroke-linecap="round"/>
-    <path d="M 776.0,183.0 L 776.0,252.0" fill="none" stroke="#334155" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-334155-13)"/>
-    <path d="M 854.0,169.0 L 854.0,264.0" fill="none" stroke="#334155" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-334155-13)"/>
-    <path d="M 950.0,191.0 L 950.0,240.0" fill="none" stroke="#334155" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-334155-13)"/>
-    <path d="M 1034.0,167.0 L 1034.0,258.0" fill="none" stroke="#334155" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-334155-13)"/>
-    <path d="M 1114.0,185.0 L 1114.0,248.0" fill="none" stroke="#334155" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-334155-13)"/>
-    <path d="M 1158.0,190.0 L 1174.0,190.0" fill="none" stroke="#DC2626" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-DC2626-17)"/>
-    <line x1="820.0" y1="338.0" x2="64.0" y2="392.0" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="5,4"/>
-    <line x1="1090.0" y1="338.0" x2="1296.0" y2="392.0" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="5,4"/>
-    <path d="M 36.0,476.0 L 36.0,596.0" fill="none" stroke="#D97706" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#arr-D97706-15)" marker-end="url(#arr-D97706-15)"/>
-    <path d="M 58.0,616.0 L 140.0,616.0" fill="none" stroke="#0284C7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#arr-0284C7-15)" marker-end="url(#arr-0284C7-15)"/>
-    <path d="M 156.0,534.0 L 172.0,534.0 Q 178.0,534.0 178.0,528.0 L 178.0,484.0 Q 178.0,478.0 184.0,478.0 L 202.0,478.0" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E293B-15)"/>
-    <path d="M 156.0,534.0 L 202.0,542.0" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E293B-15)"/>
-    <path d="M 156.0,534.0 L 172.0,534.0 Q 178.0,534.0 178.0,540.0 L 178.0,600.0 Q 178.0,606.0 184.0,606.0 L 202.0,606.0" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E293B-15)"/>
-    <path d="M 280.0,478.0 L 292.0,478.0 Q 298.0,478.0 298.0,484.0 L 298.0,494.0 Q 298.0,500.0 304.0,500.0 L 314.0,500.0" fill="none" stroke="#0284C7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0284C7-15)"/>
-    <path d="M 280.0,542.0 L 292.0,542.0 Q 298.0,542.0 298.0,536.0 L 298.0,520.0 Q 298.0,514.0 304.0,514.0 L 314.0,514.0" fill="none" stroke="#0284C7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0284C7-15)"/>
-    <path d="M 410.0,507.0 L 430.0,507.0" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E293B-15)"/>
-    <path d="M 508.0,507.0 L 525.0,507.0" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E293B-15)"/>
-    <path d="M 555.0,507.0 L 578.0,507.0" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E293B-15)"/>
-    <path d="M 618.0,526.0 L 618.0,584.0" fill="none" stroke="#15803D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-15803D-15)"/>
-    <path d="M 280.0,606.0 L 570.0,606.0" fill="none" stroke="#0F766E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-0F766E-15)"/>
-    <path d="M 666.0,603.0 L 692.0,603.0" fill="none" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E293B-16)"/>
-    <path d="M 748.0,574.0 L 748.0,540.0" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-DC2626-18)"/>
-    <path d="M 862,476 L 844,476 L 844,606 L 862,606" fill="none" stroke="#4F46E5" stroke-width="1.6" stroke-linejoin="round"/>
-    <path d="M 844.0,541.0 L 832.0,541.0 Q 826.0,541.0 826.0,535.0 L 826.0,430.0 Q 826.0,424.0 820.0,424.0 L 546.0,424.0 Q 540.0,424.0 540.0,430.0 L 540.0,492.0" fill="none" stroke="#4F46E5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-4F46E5-17)"/>
-    <path d="M 1000,440 C 1018,440 1014,532 1030,540 C 1014,548 1018,640 1000,640" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M 610.0,304.0 L 236.0,304.0" fill="none" stroke="#444444" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-444444-14)"/>
+    <path d="M 275.0,148.0 C 287.0,128.0 306.8,148.0 323.0,128.0" fill="none" stroke="#2B8A5E" stroke-width="2.3" stroke-linecap="round"/>
+    <path d="M 326.0,128.0 L 326.0,169.0" fill="none" stroke="#1A5E3F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1A5E3F-18)"/>
+    <path d="M 335.0,180.0 C 358.9,160.0 389.9,208.0 417.0,188.0" fill="none" stroke="#2B8A5E" stroke-width="2.3" stroke-linecap="round"/>
+    <path d="M 420.0,188.0 L 420.0,149.0" fill="none" stroke="#1A5E3F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1A5E3F-18)"/>
+    <path d="M 429.0,138.0 C 457.8,118.0 493.4,138.0 525.0,118.0" fill="none" stroke="#2B8A5E" stroke-width="2.3" stroke-linecap="round"/>
+    <path d="M 528.0,118.0 L 528.0,163.0" fill="none" stroke="#1A5E3F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1A5E3F-18)"/>
+    <path d="M 537.0,174.0 C 551.8,154.0 574.2,206.0 593.0,186.0" fill="none" stroke="#2B8A5E" stroke-width="2.3" stroke-linecap="round"/>
+    <path d="M 596.0,186.0 L 596.0,139.0" fill="none" stroke="#1A5E3F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1A5E3F-18)"/>
+    <path d="M 266.0,255.0 L 266.0,160.0" fill="none" stroke="#1E1E1E" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E1E1E-12)"/>
+    <path d="M 326.0,263.0 L 326.0,192.0" fill="none" stroke="#1E1E1E" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E1E1E-12)"/>
+    <path d="M 420.0,241.0 L 420.0,150.0" fill="none" stroke="#1E1E1E" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E1E1E-12)"/>
+    <path d="M 528.0,261.0 L 528.0,186.0" fill="none" stroke="#1E1E1E" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E1E1E-12)"/>
+    <path d="M 596.0,251.0 L 596.0,140.0" fill="none" stroke="#1E1E1E" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E1E1E-12)"/>
+    <path d="M 200.0,190.0 L 216.0,190.0" fill="none" stroke="#1E1E1E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E1E1E-16)"/>
+    <path d="M 608.0,128.0 L 630.0,128.0 Q 636.0,128.0 636.0,134.0 L 636.0,160.0 Q 636.0,166.0 642.0,166.0 L 656.0,166.0" fill="none" stroke="#264B8A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-264B8A-18)"/>
+    <path d="M 768.0,304.0 L 1140.0,304.0" fill="none" stroke="#444444" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-444444-14)"/>
+    <path d="M 776,172 C 804,142 828,144 854,158 C 888,176 916,196 950,180 C 982,164 1004,138 1034,156 C 1064,172 1088,188 1114,174" fill="none" stroke="#C93B3B" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 776.0,183.0 L 776.0,252.0" fill="none" stroke="#1E1E1E" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E1E1E-12)"/>
+    <path d="M 854.0,169.0 L 854.0,264.0" fill="none" stroke="#1E1E1E" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E1E1E-12)"/>
+    <path d="M 950.0,191.0 L 950.0,240.0" fill="none" stroke="#1E1E1E" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E1E1E-12)"/>
+    <path d="M 1034.0,167.0 L 1034.0,258.0" fill="none" stroke="#1E1E1E" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E1E1E-12)"/>
+    <path d="M 1114.0,185.0 L 1114.0,248.0" fill="none" stroke="#1E1E1E" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,3.5" marker-end="url(#arr-1E1E1E-12)"/>
+    <path d="M 1158.0,190.0 L 1174.0,190.0" fill="none" stroke="#C93B3B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-C93B3B-16)"/>
+    <line x1="820.0" y1="338.0" x2="64.0" y2="392.0" stroke="#C93B3B" stroke-width="1.35" stroke-dasharray="5,4"/>
+    <line x1="1090.0" y1="338.0" x2="1296.0" y2="392.0" stroke="#C93B3B" stroke-width="1.35" stroke-dasharray="5,4"/>
+    <path d="M 36.0,476.0 L 36.0,596.0" fill="none" stroke="#A66E1F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#arr-A66E1F-15)" marker-end="url(#arr-A66E1F-15)"/>
+    <path d="M 58.0,616.0 L 140.0,616.0" fill="none" stroke="#3A6B9C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#arr-3A6B9C-15)" marker-end="url(#arr-3A6B9C-15)"/>
+    <path d="M 156.0,534.0 L 172.0,534.0 Q 178.0,534.0 178.0,528.0 L 178.0,484.0 Q 178.0,478.0 184.0,478.0 L 202.0,478.0" fill="none" stroke="#1E1E1E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E1E1E-14)"/>
+    <path d="M 156.0,534.0 L 202.0,542.0" fill="none" stroke="#1E1E1E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E1E1E-14)"/>
+    <path d="M 156.0,534.0 L 172.0,534.0 Q 178.0,534.0 178.0,540.0 L 178.0,600.0 Q 178.0,606.0 184.0,606.0 L 202.0,606.0" fill="none" stroke="#1E1E1E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E1E1E-14)"/>
+    <path d="M 280.0,478.0 L 292.0,478.0 Q 298.0,478.0 298.0,484.0 L 298.0,494.0 Q 298.0,500.0 304.0,500.0 L 314.0,500.0" fill="none" stroke="#1E1E1E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E1E1E-14)"/>
+    <path d="M 280.0,542.0 L 292.0,542.0 Q 298.0,542.0 298.0,536.0 L 298.0,520.0 Q 298.0,514.0 304.0,514.0 L 314.0,514.0" fill="none" stroke="#1E1E1E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E1E1E-14)"/>
+    <path d="M 410.0,507.0 L 430.0,507.0" fill="none" stroke="#1E1E1E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E1E1E-14)"/>
+    <path d="M 508.0,507.0 L 525.0,507.0" fill="none" stroke="#1E1E1E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E1E1E-14)"/>
+    <path d="M 555.0,507.0 L 578.0,507.0" fill="none" stroke="#1E1E1E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E1E1E-14)"/>
+    <path d="M 618.0,526.0 L 618.0,584.0" fill="none" stroke="#1E1E1E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E1E1E-14)"/>
+    <path d="M 280.0,606.0 L 570.0,606.0" fill="none" stroke="#1E1E1E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E1E1E-14)"/>
+    <path d="M 666.0,603.0 L 692.0,603.0" fill="none" stroke="#1E1E1E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-1E1E1E-15)"/>
+    <path d="M 748.0,574.0 L 748.0,540.0" fill="none" stroke="#C93B3B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-C93B3B-18)"/>
+    <path d="M 862,476 L 844,476 L 844,606 L 862,606" fill="none" stroke="#264B8A" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M 844.0,541.0 L 832.0,541.0 Q 826.0,541.0 826.0,535.0 L 826.0,430.0 Q 826.0,424.0 820.0,424.0 L 546.0,424.0 Q 540.0,424.0 540.0,430.0 L 540.0,492.0" fill="none" stroke="#264B8A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-264B8A-17)"/>
+    <path d="M 1000,440 C 1018,440 1014,532 1030,540 C 1014,548 1018,640 1000,640" fill="none" stroke="#4D8A82" stroke-width="1.7" stroke-linecap="round"/>
   </g>
   <g id="layer-modules">
-    <rect x="34.0" y="76.0" width="150.0" height="38.0" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
-    <polyline points="38.0,111.0 55.8,88.1 73.5,97.3 91.2,79.0 109.0,101.9 126.8,92.7 144.5,81.3 162.2,106.4 180.0,97.3" fill="none" stroke="#0284C7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="55.8" cy="88.1" r="2.7" fill="#0284C7" stroke="#FFFFFF" stroke-width="0.7"/>
-    <circle cx="91.2" cy="79.0" r="2.7" fill="#0284C7" stroke="#FFFFFF" stroke-width="0.7"/>
-    <circle cx="109.0" cy="101.9" r="2.7" fill="#0284C7" stroke="#FFFFFF" stroke-width="0.7"/>
-    <circle cx="162.2" cy="106.4" r="2.7" fill="#0284C7" stroke="#FFFFFF" stroke-width="0.7"/>
-    <rect x="34.0" y="134.0" width="150.0" height="38.0" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
-    <polyline points="38.0,141.9 55.8,161.6 73.5,151.8 91.2,166.5 109.0,146.8 126.8,137.0 144.5,156.7 162.2,151.8 180.0,169.0" fill="none" stroke="#0D9488" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="55.8" cy="161.6" r="2.7" fill="#0D9488" stroke="#FFFFFF" stroke-width="0.7"/>
-    <circle cx="91.2" cy="166.5" r="2.7" fill="#0D9488" stroke="#FFFFFF" stroke-width="0.7"/>
-    <circle cx="109.0" cy="146.8" r="2.7" fill="#0D9488" stroke="#FFFFFF" stroke-width="0.7"/>
-    <circle cx="162.2" cy="151.8" r="2.7" fill="#0D9488" stroke="#FFFFFF" stroke-width="0.7"/>
-    <rect x="34.0" y="192.0" width="150.0" height="38.0" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
-    <polyline points="38.0,222.4 55.8,217.9 73.5,197.3 91.2,208.7 109.0,227.0 126.8,213.3 144.5,201.9 162.2,195.0 180.0,206.4" fill="none" stroke="#D97706" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="55.8" cy="217.9" r="2.7" fill="#D97706" stroke="#FFFFFF" stroke-width="0.7"/>
-    <circle cx="91.2" cy="208.7" r="2.7" fill="#D97706" stroke="#FFFFFF" stroke-width="0.7"/>
-    <circle cx="109.0" cy="227.0" r="2.7" fill="#D97706" stroke="#FFFFFF" stroke-width="0.7"/>
-    <circle cx="162.2" cy="195.0" r="2.7" fill="#D97706" stroke="#FFFFFF" stroke-width="0.7"/>
-    <rect x="36.0" y="304.0" width="146.0" height="24.0" rx="11" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5"/>
-    <text x="109.0" y="316.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#3730A3">+ Sensor Graph G=(V,E)</text>
-    <line x1="266" y1="299" x2="266" y2="309" stroke="#475569" stroke-width="1.3"/>
-    <circle cx="266" cy="262" r="5.5" fill="#22C55E" stroke="#14532D" stroke-width="1.2"/>
-    <line x1="326" y1="299" x2="326" y2="309" stroke="#475569" stroke-width="1.3"/>
-    <circle cx="326" cy="270" r="5.5" fill="#22C55E" stroke="#14532D" stroke-width="1.2"/>
-    <line x1="420" y1="299" x2="420" y2="309" stroke="#475569" stroke-width="1.3"/>
-    <circle cx="420" cy="248" r="5.5" fill="#22C55E" stroke="#14532D" stroke-width="1.2"/>
-    <line x1="528" y1="299" x2="528" y2="309" stroke="#475569" stroke-width="1.3"/>
-    <circle cx="528" cy="268" r="5.5" fill="#22C55E" stroke="#14532D" stroke-width="1.2"/>
-    <line x1="596" y1="299" x2="596" y2="309" stroke="#475569" stroke-width="1.3"/>
-    <circle cx="596" cy="258" r="5.5" fill="#22C55E" stroke="#14532D" stroke-width="1.2"/>
-    <polygon points="266.0,137.5 276.5,148.0 266.0,158.5 255.5,148.0" fill="#ECFDF5" stroke="#065F46" stroke-width="1.4"/>
-    <polygon points="326.0,169.5 336.5,180.0 326.0,190.5 315.5,180.0" fill="#D1FAE5" stroke="#065F46" stroke-width="1.4"/>
-    <polygon points="420.0,127.5 430.5,138.0 420.0,148.5 409.5,138.0" fill="#D1FAE5" stroke="#065F46" stroke-width="1.4"/>
-    <polygon points="528.0,163.5 538.5,174.0 528.0,184.5 517.5,174.0" fill="#D1FAE5" stroke="#065F46" stroke-width="1.4"/>
-    <polygon points="596.0,117.5 606.5,128.0 596.0,138.5 585.5,128.0" fill="#D1FAE5" stroke="#065F46" stroke-width="1.4"/>
-    <rect x="658.0" y="128.0" width="56.0" height="76.0" rx="12" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.8"/>
-    <text x="686.0" y="156.6" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="15" font-weight="bold" font-style="normal" fill="#1E3A8A"><tspan x="686.0" y="156.6">μ</tspan><tspan x="686.0" y="175.4">σ</tspan></text>
-    <line x1="776" y1="299" x2="776" y2="309" stroke="#475569" stroke-width="1.3"/>
-    <circle cx="776" cy="172" r="8.5" fill="#FEE2E2" stroke="#991B1B" stroke-width="1.6"/>
-    <circle cx="776" cy="260" r="5" fill="#F97316" stroke="#9A3412" stroke-width="1.1"/>
-    <line x1="854" y1="299" x2="854" y2="309" stroke="#475569" stroke-width="1.3"/>
-    <polygon points="854.0,148.5 863.5,158.0 854.0,167.5 844.5,158.0" fill="#FEE2E2" stroke="#991B1B" stroke-width="1.4"/>
-    <circle cx="854" cy="272" r="5" fill="#F97316" stroke="#9A3412" stroke-width="1.1"/>
-    <line x1="950" y1="299" x2="950" y2="309" stroke="#475569" stroke-width="1.3"/>
-    <polygon points="950.0,170.5 959.5,180.0 950.0,189.5 940.5,180.0" fill="#FEE2E2" stroke="#991B1B" stroke-width="1.4"/>
-    <circle cx="950" cy="248" r="5" fill="#F97316" stroke="#9A3412" stroke-width="1.1"/>
-    <line x1="1034" y1="299" x2="1034" y2="309" stroke="#475569" stroke-width="1.3"/>
-    <polygon points="1034.0,146.5 1043.5,156.0 1034.0,165.5 1024.5,156.0" fill="#FEE2E2" stroke="#991B1B" stroke-width="1.4"/>
-    <circle cx="1034" cy="266" r="5" fill="#F97316" stroke="#9A3412" stroke-width="1.1"/>
-    <line x1="1114" y1="299" x2="1114" y2="309" stroke="#475569" stroke-width="1.3"/>
-    <polygon points="1114.0,164.5 1123.5,174.0 1114.0,183.5 1104.5,174.0" fill="#FEE2E2" stroke="#991B1B" stroke-width="1.4"/>
-    <circle cx="1114" cy="256" r="5" fill="#F97316" stroke="#9A3412" stroke-width="1.1"/>
-    <rect x="1190.0" y="76.0" width="136.0" height="38.0" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
-    <polyline points="1194.0,111.0 1210.0,88.1 1226.0,97.3 1242.0,79.0 1258.0,101.9 1274.0,92.7 1290.0,91.3 1306.0,81.5 1322.0,105.5" fill="none" stroke="#0284C7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    <line x1="1278" y1="78" x2="1278" y2="112" stroke="#DC2626" stroke-width="1.0" stroke-dasharray="3,2"/>
-    <rect x="1190.0" y="134.0" width="136.0" height="38.0" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
-    <polyline points="1194.0,142.3 1210.0,163.7 1226.0,153.0 1242.0,169.0 1258.0,147.7 1274.0,137.0 1290.0,138.6 1306.0,153.0 1322.0,153.5" fill="none" stroke="#0D9488" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    <line x1="1278" y1="136" x2="1278" y2="170" stroke="#DC2626" stroke-width="1.0" stroke-dasharray="3,2"/>
-    <rect x="1190.0" y="192.0" width="136.0" height="38.0" rx="3" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.0"/>
-    <polyline points="1194.0,222.2 1210.0,217.3 1226.0,195.5 1242.0,207.6 1258.0,227.0 1274.0,212.5 1290.0,210.0 1306.0,199.1 1322.0,195.0" fill="none" stroke="#D97706" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    <line x1="1278" y1="194" x2="1278" y2="228" stroke="#DC2626" stroke-width="1.0" stroke-dasharray="3,2"/>
-    <polygon points="56.0,474.0 65.0,467.4 149.0,467.4 140.0,474.0" fill="#7DD3FC" stroke="#0F172A" stroke-width="1.0" stroke-linejoin="round"/>
-    <polygon points="140.0,474.0 149.0,467.4 149.0,491.4 140.0,498.0" fill="#0284C7" stroke="#0F172A" stroke-width="1.0" stroke-linejoin="round"/>
-    <rect x="56.0" y="474.0" width="84.0" height="24.0" fill="#38BDF8" stroke="#0F172A" stroke-width="1.0"/>
-    <line x1="77.0" y1="474.0" x2="77.0" y2="498.0" stroke="#0F172A" stroke-width="0.9"/>
-    <line x1="77.0" y1="474.0" x2="86.0" y2="467.4" stroke="#0F172A" stroke-width="0.8"/>
-    <line x1="98.0" y1="474.0" x2="98.0" y2="498.0" stroke="#0F172A" stroke-width="0.9"/>
-    <line x1="98.0" y1="474.0" x2="107.0" y2="467.4" stroke="#0F172A" stroke-width="0.8"/>
-    <line x1="119.0" y1="474.0" x2="119.0" y2="498.0" stroke="#0F172A" stroke-width="0.9"/>
-    <line x1="119.0" y1="474.0" x2="128.0" y2="467.4" stroke="#0F172A" stroke-width="0.8"/>
-    <polygon points="56.0,522.0 65.0,515.4 149.0,515.4 140.0,522.0" fill="#5EEAD4" stroke="#0F172A" stroke-width="1.0" stroke-linejoin="round"/>
-    <polygon points="140.0,522.0 149.0,515.4 149.0,539.4 140.0,546.0" fill="#0F766E" stroke="#0F172A" stroke-width="1.0" stroke-linejoin="round"/>
-    <rect x="56.0" y="522.0" width="84.0" height="24.0" fill="#14B8A6" stroke="#0F172A" stroke-width="1.0"/>
-    <line x1="77.0" y1="522.0" x2="77.0" y2="546.0" stroke="#0F172A" stroke-width="0.9"/>
-    <line x1="77.0" y1="522.0" x2="86.0" y2="515.4" stroke="#0F172A" stroke-width="0.8"/>
-    <line x1="98.0" y1="522.0" x2="98.0" y2="546.0" stroke="#0F172A" stroke-width="0.9"/>
-    <line x1="98.0" y1="522.0" x2="107.0" y2="515.4" stroke="#0F172A" stroke-width="0.8"/>
-    <line x1="119.0" y1="522.0" x2="119.0" y2="546.0" stroke="#0F172A" stroke-width="0.9"/>
-    <line x1="119.0" y1="522.0" x2="128.0" y2="515.4" stroke="#0F172A" stroke-width="0.8"/>
-    <polygon points="56.0,570.0 65.0,563.4 149.0,563.4 140.0,570.0" fill="#FDE68A" stroke="#0F172A" stroke-width="1.0" stroke-linejoin="round"/>
-    <polygon points="140.0,570.0 149.0,563.4 149.0,587.4 140.0,594.0" fill="#B45309" stroke="#0F172A" stroke-width="1.0" stroke-linejoin="round"/>
-    <rect x="56.0" y="570.0" width="84.0" height="24.0" fill="#F59E0B" stroke="#0F172A" stroke-width="1.0"/>
-    <line x1="77.0" y1="570.0" x2="77.0" y2="594.0" stroke="#0F172A" stroke-width="0.9"/>
-    <line x1="77.0" y1="570.0" x2="86.0" y2="563.4" stroke="#0F172A" stroke-width="0.8"/>
-    <line x1="98.0" y1="570.0" x2="98.0" y2="594.0" stroke="#0F172A" stroke-width="0.9"/>
-    <line x1="98.0" y1="570.0" x2="107.0" y2="563.4" stroke="#0F172A" stroke-width="0.8"/>
-    <line x1="119.0" y1="570.0" x2="119.0" y2="594.0" stroke="#0F172A" stroke-width="0.9"/>
-    <line x1="119.0" y1="570.0" x2="128.0" y2="563.4" stroke="#0F172A" stroke-width="0.8"/>
-    <rect x="212.0" y="456.0" width="70.0" height="32.0" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.2" opacity="0.60"/>
-    <rect x="208.0" y="459.0" width="70.0" height="32.0" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.2" opacity="0.80"/>
-    <rect x="204.0" y="462.0" width="70.0" height="32.0" rx="7" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
-    <text x="239.0" y="478.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1E293B">Linear Q</text>
-    <rect x="212.0" y="520.0" width="70.0" height="32.0" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.2" opacity="0.60"/>
-    <rect x="208.0" y="523.0" width="70.0" height="32.0" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.2" opacity="0.80"/>
-    <rect x="204.0" y="526.0" width="70.0" height="32.0" rx="7" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
-    <text x="239.0" y="542.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1E293B">Linear K</text>
-    <rect x="212.0" y="584.0" width="70.0" height="32.0" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.2" opacity="0.60"/>
-    <rect x="208.0" y="587.0" width="70.0" height="32.0" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.2" opacity="0.80"/>
-    <rect x="204.0" y="590.0" width="70.0" height="32.0" rx="7" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
-    <text x="239.0" y="606.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1E293B">Linear V</text>
-    <rect x="316.0" y="490.0" width="92.0" height="34.0" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
-    <text x="362.0" y="507.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#1E3A8A">MatMul (QKᵀ)</text>
-    <rect x="432.0" y="490.0" width="74.0" height="34.0" rx="7" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
-    <text x="469.0" y="507.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#78350F">Scale 1/√d</text>
-    <circle cx="540.0" cy="507.0" r="13.0" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.4"/>
-    <text x="540.0" y="507.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="16" font-weight="bold" font-style="normal" fill="#4F46E5">+</text>
-    <rect x="580.0" y="490.0" width="76.0" height="34.0" rx="7" fill="#DCFCE7" stroke="#15803D" stroke-width="1.5"/>
-    <text x="618.0" y="507.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#14532D">SoftMax</text>
-    <rect x="572.0" y="586.0" width="92.0" height="34.0" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
-    <text x="618.0" y="603.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#1E3A8A">MatMul (·V)</text>
-    <rect x="694.0" y="576.0" width="108.0" height="54.0" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.5"/>
-    <text x="748.0" y="596.4" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#5B21B6"><tspan x="748.0" y="596.4">Gated Residual</tspan><tspan x="748.0" y="609.6">MLP + Tanh</tspan></text>
-    <rect x="694" y="452" width="108" height="86" rx="8" fill="#FFF1F2" stroke="#DC2626" stroke-width="1.6"/>
-    <line x1="705.2" y1="471.5" x2="710.8" y2="464.5" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="724.7" y1="471.0" x2="731.3" y2="465.0" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="743.8" y1="469.5" x2="752.2" y2="466.5" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="763.5" y1="467.8" x2="772.5" y2="468.2" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="783.6" y1="467.1" x2="792.4" y2="468.9" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="705.2" y1="489.5" x2="710.8" y2="482.5" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="724.7" y1="489.0" x2="731.3" y2="483.0" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="743.8" y1="487.5" x2="752.2" y2="484.5" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="763.5" y1="485.8" x2="772.5" y2="486.2" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="783.6" y1="485.1" x2="792.4" y2="486.9" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="705.2" y1="507.5" x2="710.8" y2="500.5" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="724.7" y1="507.0" x2="731.3" y2="501.0" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="743.8" y1="505.5" x2="752.2" y2="502.5" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="763.5" y1="503.8" x2="772.5" y2="504.2" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="783.6" y1="503.1" x2="792.4" y2="504.9" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="705.2" y1="525.5" x2="710.8" y2="518.5" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="724.7" y1="525.0" x2="731.3" y2="519.0" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="743.8" y1="523.5" x2="752.2" y2="520.5" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="763.5" y1="521.8" x2="772.5" y2="522.2" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <line x1="783.6" y1="521.1" x2="792.4" y2="522.9" stroke="#F87171" stroke-width="1.1" opacity="0.45"/>
-    <rect x="886.0" y="436.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="902.0" y="436.0" width="16.0" height="16.0" fill="#DBEAFE" stroke="#334155" stroke-width="0.8"/>
-    <rect x="918.0" y="436.0" width="16.0" height="16.0" fill="#93C5FD" stroke="#334155" stroke-width="0.8"/>
-    <rect x="934.0" y="436.0" width="16.0" height="16.0" fill="#3B82F6" stroke="#334155" stroke-width="0.8"/>
-    <rect x="950.0" y="436.0" width="16.0" height="16.0" fill="#93C5FD" stroke="#334155" stroke-width="0.8"/>
-    <rect x="886.0" y="452.0" width="16.0" height="16.0" fill="#DBEAFE" stroke="#334155" stroke-width="0.8"/>
-    <rect x="902.0" y="452.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="918.0" y="452.0" width="16.0" height="16.0" fill="#DBEAFE" stroke="#334155" stroke-width="0.8"/>
-    <rect x="934.0" y="452.0" width="16.0" height="16.0" fill="#93C5FD" stroke="#334155" stroke-width="0.8"/>
-    <rect x="950.0" y="452.0" width="16.0" height="16.0" fill="#93C5FD" stroke="#334155" stroke-width="0.8"/>
-    <rect x="886.0" y="468.0" width="16.0" height="16.0" fill="#93C5FD" stroke="#334155" stroke-width="0.8"/>
-    <rect x="902.0" y="468.0" width="16.0" height="16.0" fill="#DBEAFE" stroke="#334155" stroke-width="0.8"/>
-    <rect x="918.0" y="468.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="934.0" y="468.0" width="16.0" height="16.0" fill="#DBEAFE" stroke="#334155" stroke-width="0.8"/>
-    <rect x="950.0" y="468.0" width="16.0" height="16.0" fill="#3B82F6" stroke="#334155" stroke-width="0.8"/>
-    <rect x="886.0" y="484.0" width="16.0" height="16.0" fill="#3B82F6" stroke="#334155" stroke-width="0.8"/>
-    <rect x="902.0" y="484.0" width="16.0" height="16.0" fill="#93C5FD" stroke="#334155" stroke-width="0.8"/>
-    <rect x="918.0" y="484.0" width="16.0" height="16.0" fill="#DBEAFE" stroke="#334155" stroke-width="0.8"/>
-    <rect x="934.0" y="484.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="950.0" y="484.0" width="16.0" height="16.0" fill="#DBEAFE" stroke="#334155" stroke-width="0.8"/>
-    <rect x="886.0" y="500.0" width="16.0" height="16.0" fill="#93C5FD" stroke="#334155" stroke-width="0.8"/>
-    <rect x="902.0" y="500.0" width="16.0" height="16.0" fill="#93C5FD" stroke="#334155" stroke-width="0.8"/>
-    <rect x="918.0" y="500.0" width="16.0" height="16.0" fill="#3B82F6" stroke="#334155" stroke-width="0.8"/>
-    <rect x="934.0" y="500.0" width="16.0" height="16.0" fill="#DBEAFE" stroke="#334155" stroke-width="0.8"/>
-    <rect x="950.0" y="500.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
+    <rect x="34.0" y="76.0" width="150.0" height="38.0" rx="3" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1.0"/>
+    <polyline points="38.0,111.0 55.8,88.1 73.5,97.3 91.2,79.0 109.0,101.9 126.8,92.7 144.5,81.3 162.2,106.4 180.0,97.3" fill="none" stroke="#2B6CB0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="55.8" cy="88.1" r="2.7" fill="#2B6CB0" stroke="#FFFFFF" stroke-width="0.7"/>
+    <circle cx="91.2" cy="79.0" r="2.7" fill="#2B6CB0" stroke="#FFFFFF" stroke-width="0.7"/>
+    <circle cx="109.0" cy="101.9" r="2.7" fill="#2B6CB0" stroke="#FFFFFF" stroke-width="0.7"/>
+    <circle cx="162.2" cy="106.4" r="2.7" fill="#2B6CB0" stroke="#FFFFFF" stroke-width="0.7"/>
+    <rect x="34.0" y="134.0" width="150.0" height="38.0" rx="3" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1.0"/>
+    <polyline points="38.0,141.9 55.8,161.6 73.5,151.8 91.2,166.5 109.0,146.8 126.8,137.0 144.5,156.7 162.2,151.8 180.0,169.0" fill="none" stroke="#2A857C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="55.8" cy="161.6" r="2.7" fill="#2A857C" stroke="#FFFFFF" stroke-width="0.7"/>
+    <circle cx="91.2" cy="166.5" r="2.7" fill="#2A857C" stroke="#FFFFFF" stroke-width="0.7"/>
+    <circle cx="109.0" cy="146.8" r="2.7" fill="#2A857C" stroke="#FFFFFF" stroke-width="0.7"/>
+    <circle cx="162.2" cy="151.8" r="2.7" fill="#2A857C" stroke="#FFFFFF" stroke-width="0.7"/>
+    <rect x="34.0" y="192.0" width="150.0" height="38.0" rx="3" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1.0"/>
+    <polyline points="38.0,222.4 55.8,217.9 73.5,197.3 91.2,208.7 109.0,227.0 126.8,213.3 144.5,201.9 162.2,195.0 180.0,206.4" fill="none" stroke="#C87D1E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="55.8" cy="217.9" r="2.7" fill="#C87D1E" stroke="#FFFFFF" stroke-width="0.7"/>
+    <circle cx="91.2" cy="208.7" r="2.7" fill="#C87D1E" stroke="#FFFFFF" stroke-width="0.7"/>
+    <circle cx="109.0" cy="227.0" r="2.7" fill="#C87D1E" stroke="#FFFFFF" stroke-width="0.7"/>
+    <circle cx="162.2" cy="195.0" r="2.7" fill="#C87D1E" stroke="#FFFFFF" stroke-width="0.7"/>
+    <rect x="36.0" y="304.0" width="146.0" height="24.0" rx="11" fill="#F4F5F5" stroke="#264B8A" stroke-width="1.2"/>
+    <text x="109.0" y="316.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#264B8A">+ Sensor Graph G=(V,E)</text>
+    <line x1="266" y1="299" x2="266" y2="309" stroke="#444444" stroke-width="1.2"/>
+    <circle cx="266" cy="262" r="5.2" fill="#4BAE6E" stroke="#1E1E1E" stroke-width="1.1"/>
+    <line x1="326" y1="299" x2="326" y2="309" stroke="#444444" stroke-width="1.2"/>
+    <circle cx="326" cy="270" r="5.2" fill="#4BAE6E" stroke="#1E1E1E" stroke-width="1.1"/>
+    <line x1="420" y1="299" x2="420" y2="309" stroke="#444444" stroke-width="1.2"/>
+    <circle cx="420" cy="248" r="5.2" fill="#4BAE6E" stroke="#1E1E1E" stroke-width="1.1"/>
+    <line x1="528" y1="299" x2="528" y2="309" stroke="#444444" stroke-width="1.2"/>
+    <circle cx="528" cy="268" r="5.2" fill="#4BAE6E" stroke="#1E1E1E" stroke-width="1.1"/>
+    <line x1="596" y1="299" x2="596" y2="309" stroke="#444444" stroke-width="1.2"/>
+    <circle cx="596" cy="258" r="5.2" fill="#4BAE6E" stroke="#1E1E1E" stroke-width="1.1"/>
+    <polygon points="266.0,137.8 276.2,148.0 266.0,158.2 255.8,148.0" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="1.35"/>
+    <polygon points="326.0,169.8 336.2,180.0 326.0,190.2 315.8,180.0" fill="#D4EFE0" stroke="#1E1E1E" stroke-width="1.35"/>
+    <polygon points="420.0,127.8 430.2,138.0 420.0,148.2 409.8,138.0" fill="#D4EFE0" stroke="#1E1E1E" stroke-width="1.35"/>
+    <polygon points="528.0,163.8 538.2,174.0 528.0,184.2 517.8,174.0" fill="#D4EFE0" stroke="#1E1E1E" stroke-width="1.35"/>
+    <polygon points="596.0,117.8 606.2,128.0 596.0,138.2 585.8,128.0" fill="#D4EFE0" stroke="#1E1E1E" stroke-width="1.35"/>
+    <rect x="658.0" y="128.0" width="56.0" height="76.0" rx="10" fill="#B8CFF0" stroke="#1E1E1E" stroke-width="1.4"/>
+    <text x="686.0" y="156.6" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="15" font-weight="bold" font-style="normal" fill="#1E1E1E"><tspan x="686.0" y="156.6">μ</tspan><tspan x="686.0" y="175.4">σ</tspan></text>
+    <line x1="776" y1="299" x2="776" y2="309" stroke="#444444" stroke-width="1.2"/>
+    <circle cx="776" cy="172" r="8.2" fill="#F8D8D8" stroke="#1E1E1E" stroke-width="1.4"/>
+    <circle cx="776" cy="260" r="4.8" fill="#D97D28" stroke="#1E1E1E" stroke-width="1.1"/>
+    <line x1="854" y1="299" x2="854" y2="309" stroke="#444444" stroke-width="1.2"/>
+    <polygon points="854.0,148.5 863.5,158.0 854.0,167.5 844.5,158.0" fill="#F8D8D8" stroke="#1E1E1E" stroke-width="1.35"/>
+    <circle cx="854" cy="272" r="4.8" fill="#D97D28" stroke="#1E1E1E" stroke-width="1.1"/>
+    <line x1="950" y1="299" x2="950" y2="309" stroke="#444444" stroke-width="1.2"/>
+    <polygon points="950.0,170.5 959.5,180.0 950.0,189.5 940.5,180.0" fill="#F8D8D8" stroke="#1E1E1E" stroke-width="1.35"/>
+    <circle cx="950" cy="248" r="4.8" fill="#D97D28" stroke="#1E1E1E" stroke-width="1.1"/>
+    <line x1="1034" y1="299" x2="1034" y2="309" stroke="#444444" stroke-width="1.2"/>
+    <polygon points="1034.0,146.5 1043.5,156.0 1034.0,165.5 1024.5,156.0" fill="#F8D8D8" stroke="#1E1E1E" stroke-width="1.35"/>
+    <circle cx="1034" cy="266" r="4.8" fill="#D97D28" stroke="#1E1E1E" stroke-width="1.1"/>
+    <line x1="1114" y1="299" x2="1114" y2="309" stroke="#444444" stroke-width="1.2"/>
+    <polygon points="1114.0,164.5 1123.5,174.0 1114.0,183.5 1104.5,174.0" fill="#F8D8D8" stroke="#1E1E1E" stroke-width="1.35"/>
+    <circle cx="1114" cy="256" r="4.8" fill="#D97D28" stroke="#1E1E1E" stroke-width="1.1"/>
+    <rect x="1190.0" y="76.0" width="136.0" height="38.0" rx="3" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1.0"/>
+    <polyline points="1194.0,111.0 1210.0,88.1 1226.0,97.3 1242.0,79.0 1258.0,101.9 1274.0,92.7 1290.0,91.3 1306.0,81.5 1322.0,105.5" fill="none" stroke="#2B6CB0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="1278" y1="78" x2="1278" y2="112" stroke="#C93B3B" stroke-width="1.1" stroke-dasharray="3,2"/>
+    <rect x="1190.0" y="134.0" width="136.0" height="38.0" rx="3" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1.0"/>
+    <polyline points="1194.0,142.3 1210.0,163.7 1226.0,153.0 1242.0,169.0 1258.0,147.7 1274.0,137.0 1290.0,138.6 1306.0,153.0 1322.0,153.5" fill="none" stroke="#2A857C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="1278" y1="136" x2="1278" y2="170" stroke="#C93B3B" stroke-width="1.1" stroke-dasharray="3,2"/>
+    <rect x="1190.0" y="192.0" width="136.0" height="38.0" rx="3" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1.0"/>
+    <polyline points="1194.0,222.2 1210.0,217.3 1226.0,195.5 1242.0,207.6 1258.0,227.0 1274.0,212.5 1290.0,210.0 1306.0,199.1 1322.0,195.0" fill="none" stroke="#C87D1E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="1278" y1="194" x2="1278" y2="228" stroke="#C93B3B" stroke-width="1.1" stroke-dasharray="3,2"/>
+    <polygon points="56.0,474.0 65.0,467.4 149.0,467.4 140.0,474.0" fill="#8EB8DD" stroke="#1E1E1E" stroke-width="1.0" stroke-linejoin="round"/>
+    <polygon points="140.0,474.0 149.0,467.4 149.0,491.4 140.0,498.0" fill="#3A6B9C" stroke="#1E1E1E" stroke-width="1.0" stroke-linejoin="round"/>
+    <rect x="56.0" y="474.0" width="84.0" height="24.0" fill="#5C92C4" stroke="#1E1E1E" stroke-width="1.0"/>
+    <line x1="77.0" y1="474.0" x2="77.0" y2="498.0" stroke="#1E1E1E" stroke-width="0.9"/>
+    <line x1="77.0" y1="474.0" x2="86.0" y2="467.4" stroke="#1E1E1E" stroke-width="0.8"/>
+    <line x1="98.0" y1="474.0" x2="98.0" y2="498.0" stroke="#1E1E1E" stroke-width="0.9"/>
+    <line x1="98.0" y1="474.0" x2="107.0" y2="467.4" stroke="#1E1E1E" stroke-width="0.8"/>
+    <line x1="119.0" y1="474.0" x2="119.0" y2="498.0" stroke="#1E1E1E" stroke-width="0.9"/>
+    <line x1="119.0" y1="474.0" x2="128.0" y2="467.4" stroke="#1E1E1E" stroke-width="0.8"/>
+    <polygon points="56.0,522.0 65.0,515.4 149.0,515.4 140.0,522.0" fill="#83C2BA" stroke="#1E1E1E" stroke-width="1.0" stroke-linejoin="round"/>
+    <polygon points="140.0,522.0 149.0,515.4 149.0,539.4 140.0,546.0" fill="#2D736B" stroke="#1E1E1E" stroke-width="1.0" stroke-linejoin="round"/>
+    <rect x="56.0" y="522.0" width="84.0" height="24.0" fill="#4EA096" stroke="#1E1E1E" stroke-width="1.0"/>
+    <line x1="77.0" y1="522.0" x2="77.0" y2="546.0" stroke="#1E1E1E" stroke-width="0.9"/>
+    <line x1="77.0" y1="522.0" x2="86.0" y2="515.4" stroke="#1E1E1E" stroke-width="0.8"/>
+    <line x1="98.0" y1="522.0" x2="98.0" y2="546.0" stroke="#1E1E1E" stroke-width="0.9"/>
+    <line x1="98.0" y1="522.0" x2="107.0" y2="515.4" stroke="#1E1E1E" stroke-width="0.8"/>
+    <line x1="119.0" y1="522.0" x2="119.0" y2="546.0" stroke="#1E1E1E" stroke-width="0.9"/>
+    <line x1="119.0" y1="522.0" x2="128.0" y2="515.4" stroke="#1E1E1E" stroke-width="0.8"/>
+    <polygon points="56.0,570.0 65.0,563.4 149.0,563.4 140.0,570.0" fill="#EAC07E" stroke="#1E1E1E" stroke-width="1.0" stroke-linejoin="round"/>
+    <polygon points="140.0,570.0 149.0,563.4 149.0,587.4 140.0,594.0" fill="#A66E1F" stroke="#1E1E1E" stroke-width="1.0" stroke-linejoin="round"/>
+    <rect x="56.0" y="570.0" width="84.0" height="24.0" fill="#D99A3E" stroke="#1E1E1E" stroke-width="1.0"/>
+    <line x1="77.0" y1="570.0" x2="77.0" y2="594.0" stroke="#1E1E1E" stroke-width="0.9"/>
+    <line x1="77.0" y1="570.0" x2="86.0" y2="563.4" stroke="#1E1E1E" stroke-width="0.8"/>
+    <line x1="98.0" y1="570.0" x2="98.0" y2="594.0" stroke="#1E1E1E" stroke-width="0.9"/>
+    <line x1="98.0" y1="570.0" x2="107.0" y2="563.4" stroke="#1E1E1E" stroke-width="0.8"/>
+    <line x1="119.0" y1="570.0" x2="119.0" y2="594.0" stroke="#1E1E1E" stroke-width="0.9"/>
+    <line x1="119.0" y1="570.0" x2="128.0" y2="563.4" stroke="#1E1E1E" stroke-width="0.8"/>
+    <rect x="212.0" y="456.0" width="70.0" height="32.0" rx="6" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.2" opacity="0.60"/>
+    <rect x="208.0" y="459.0" width="70.0" height="32.0" rx="6" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.2" opacity="0.80"/>
+    <rect x="204.0" y="462.0" width="70.0" height="32.0" rx="6" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.3"/>
+    <text x="239.0" y="478.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1A1A1A">Linear Q</text>
+    <rect x="212.0" y="520.0" width="70.0" height="32.0" rx="6" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.2" opacity="0.60"/>
+    <rect x="208.0" y="523.0" width="70.0" height="32.0" rx="6" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.2" opacity="0.80"/>
+    <rect x="204.0" y="526.0" width="70.0" height="32.0" rx="6" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.3"/>
+    <text x="239.0" y="542.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1A1A1A">Linear K</text>
+    <rect x="212.0" y="584.0" width="70.0" height="32.0" rx="6" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.2" opacity="0.60"/>
+    <rect x="208.0" y="587.0" width="70.0" height="32.0" rx="6" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.2" opacity="0.80"/>
+    <rect x="204.0" y="590.0" width="70.0" height="32.0" rx="6" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.3"/>
+    <text x="239.0" y="606.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1A1A1A">Linear V</text>
+    <rect x="316.0" y="490.0" width="92.0" height="34.0" rx="5" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.3"/>
+    <text x="362.0" y="507.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#1E1E1E">MatMul (QKᵀ)</text>
+    <rect x="432.0" y="490.0" width="74.0" height="34.0" rx="5" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.3"/>
+    <text x="469.0" y="507.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#1E1E1E">Scale 1/√d</text>
+    <circle cx="540.0" cy="507.0" r="13.0" fill="#E8EEF8" stroke="#264B8A" stroke-width="1.4"/>
+    <text x="540.0" y="507.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="16" font-weight="bold" font-style="normal" fill="#264B8A">+</text>
+    <rect x="580.0" y="490.0" width="76.0" height="34.0" rx="5" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.3"/>
+    <text x="618.0" y="507.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#1E1E1E">SoftMax</text>
+    <rect x="572.0" y="586.0" width="92.0" height="34.0" rx="5" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.3"/>
+    <text x="618.0" y="603.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#1E1E1E">MatMul (·V)</text>
+    <rect x="694.0" y="576.0" width="108.0" height="54.0" rx="6" fill="#F4F5F5" stroke="#1E1E1E" stroke-width="1.3"/>
+    <text x="748.0" y="596.4" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#1E1E1E"><tspan x="748.0" y="596.4">Gated Residual</tspan><tspan x="748.0" y="609.6">MLP + Tanh</tspan></text>
+    <rect x="694" y="452" width="108" height="86" rx="6" fill="#FDF2F2" stroke="#C93B3B" stroke-width="1.7"/>
+    <line x1="705.2" y1="471.5" x2="710.8" y2="464.5" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="724.7" y1="471.0" x2="731.3" y2="465.0" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="743.8" y1="469.5" x2="752.2" y2="466.5" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="763.5" y1="467.8" x2="772.5" y2="468.2" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="783.6" y1="467.1" x2="792.4" y2="468.9" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="705.2" y1="489.5" x2="710.8" y2="482.5" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="724.7" y1="489.0" x2="731.3" y2="483.0" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="743.8" y1="487.5" x2="752.2" y2="484.5" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="763.5" y1="485.8" x2="772.5" y2="486.2" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="783.6" y1="485.1" x2="792.4" y2="486.9" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="705.2" y1="507.5" x2="710.8" y2="500.5" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="724.7" y1="507.0" x2="731.3" y2="501.0" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="743.8" y1="505.5" x2="752.2" y2="502.5" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="763.5" y1="503.8" x2="772.5" y2="504.2" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="783.6" y1="503.1" x2="792.4" y2="504.9" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="705.2" y1="525.5" x2="710.8" y2="518.5" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="724.7" y1="525.0" x2="731.3" y2="519.0" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="743.8" y1="523.5" x2="752.2" y2="520.5" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="763.5" y1="521.8" x2="772.5" y2="522.2" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <line x1="783.6" y1="521.1" x2="792.4" y2="522.9" stroke="#C93B3B" stroke-width="1.0" opacity="0.35"/>
+    <rect x="886.0" y="436.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="902.0" y="436.0" width="16.0" height="16.0" fill="#DAE7F7" stroke="#333333" stroke-width="0.8"/>
+    <rect x="918.0" y="436.0" width="16.0" height="16.0" fill="#9BBCE8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="934.0" y="436.0" width="16.0" height="16.0" fill="#4D82C9" stroke="#333333" stroke-width="0.8"/>
+    <rect x="950.0" y="436.0" width="16.0" height="16.0" fill="#9BBCE8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="886.0" y="452.0" width="16.0" height="16.0" fill="#DAE7F7" stroke="#333333" stroke-width="0.8"/>
+    <rect x="902.0" y="452.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="918.0" y="452.0" width="16.0" height="16.0" fill="#DAE7F7" stroke="#333333" stroke-width="0.8"/>
+    <rect x="934.0" y="452.0" width="16.0" height="16.0" fill="#9BBCE8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="950.0" y="452.0" width="16.0" height="16.0" fill="#9BBCE8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="886.0" y="468.0" width="16.0" height="16.0" fill="#9BBCE8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="902.0" y="468.0" width="16.0" height="16.0" fill="#DAE7F7" stroke="#333333" stroke-width="0.8"/>
+    <rect x="918.0" y="468.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="934.0" y="468.0" width="16.0" height="16.0" fill="#DAE7F7" stroke="#333333" stroke-width="0.8"/>
+    <rect x="950.0" y="468.0" width="16.0" height="16.0" fill="#4D82C9" stroke="#333333" stroke-width="0.8"/>
+    <rect x="886.0" y="484.0" width="16.0" height="16.0" fill="#4D82C9" stroke="#333333" stroke-width="0.8"/>
+    <rect x="902.0" y="484.0" width="16.0" height="16.0" fill="#9BBCE8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="918.0" y="484.0" width="16.0" height="16.0" fill="#DAE7F7" stroke="#333333" stroke-width="0.8"/>
+    <rect x="934.0" y="484.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="950.0" y="484.0" width="16.0" height="16.0" fill="#DAE7F7" stroke="#333333" stroke-width="0.8"/>
+    <rect x="886.0" y="500.0" width="16.0" height="16.0" fill="#9BBCE8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="902.0" y="500.0" width="16.0" height="16.0" fill="#9BBCE8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="918.0" y="500.0" width="16.0" height="16.0" fill="#4D82C9" stroke="#333333" stroke-width="0.8"/>
+    <rect x="934.0" y="500.0" width="16.0" height="16.0" fill="#DAE7F7" stroke="#333333" stroke-width="0.8"/>
+    <rect x="950.0" y="500.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
     <text x="880.0" y="444.0" text-anchor="end" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#334155">v₁</text>
     <text x="880.0" y="460.0" text-anchor="end" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#334155">v₂</text>
     <text x="880.0" y="476.0" text-anchor="end" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#334155">v₃</text>
@@ -253,101 +250,101 @@
     <text x="942.0" y="428.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#334155">v₄</text>
     <text x="958.0" y="428.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#334155">v₅</text>
     <text x="926.0" y="529.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#1E293B">Spatial Encoding B_sp</text>
-    <rect x="886.0" y="566.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="902.0" y="566.0" width="16.0" height="16.0" fill="#FCA5A5" stroke="#334155" stroke-width="0.8"/>
-    <rect x="918.0" y="566.0" width="16.0" height="16.0" fill="#FDBA74" stroke="#334155" stroke-width="0.8"/>
-    <rect x="934.0" y="566.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="950.0" y="566.0" width="16.0" height="16.0" fill="#86EFAC" stroke="#334155" stroke-width="0.8"/>
-    <rect x="886.0" y="582.0" width="16.0" height="16.0" fill="#FCA5A5" stroke="#334155" stroke-width="0.8"/>
-    <rect x="902.0" y="582.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="918.0" y="582.0" width="16.0" height="16.0" fill="#93C5FD" stroke="#334155" stroke-width="0.8"/>
-    <rect x="934.0" y="582.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="950.0" y="582.0" width="16.0" height="16.0" fill="#C4B5FD" stroke="#334155" stroke-width="0.8"/>
-    <rect x="886.0" y="598.0" width="16.0" height="16.0" fill="#FDBA74" stroke="#334155" stroke-width="0.8"/>
-    <rect x="902.0" y="598.0" width="16.0" height="16.0" fill="#93C5FD" stroke="#334155" stroke-width="0.8"/>
-    <rect x="918.0" y="598.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="934.0" y="598.0" width="16.0" height="16.0" fill="#FCA5A5" stroke="#334155" stroke-width="0.8"/>
-    <rect x="950.0" y="598.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="886.0" y="614.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="902.0" y="614.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="918.0" y="614.0" width="16.0" height="16.0" fill="#FCA5A5" stroke="#334155" stroke-width="0.8"/>
-    <rect x="934.0" y="614.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="950.0" y="614.0" width="16.0" height="16.0" fill="#86EFAC" stroke="#334155" stroke-width="0.8"/>
-    <rect x="886.0" y="630.0" width="16.0" height="16.0" fill="#86EFAC" stroke="#334155" stroke-width="0.8"/>
-    <rect x="902.0" y="630.0" width="16.0" height="16.0" fill="#C4B5FD" stroke="#334155" stroke-width="0.8"/>
-    <rect x="918.0" y="630.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
-    <rect x="934.0" y="630.0" width="16.0" height="16.0" fill="#86EFAC" stroke="#334155" stroke-width="0.8"/>
-    <rect x="950.0" y="630.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#334155" stroke-width="0.8"/>
+    <rect x="886.0" y="566.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="902.0" y="566.0" width="16.0" height="16.0" fill="#E5989B" stroke="#333333" stroke-width="0.8"/>
+    <rect x="918.0" y="566.0" width="16.0" height="16.0" fill="#EBB882" stroke="#333333" stroke-width="0.8"/>
+    <rect x="934.0" y="566.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="950.0" y="566.0" width="16.0" height="16.0" fill="#9FD1A8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="886.0" y="582.0" width="16.0" height="16.0" fill="#E5989B" stroke="#333333" stroke-width="0.8"/>
+    <rect x="902.0" y="582.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="918.0" y="582.0" width="16.0" height="16.0" fill="#9BBCE8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="934.0" y="582.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="950.0" y="582.0" width="16.0" height="16.0" fill="#BFA9D9" stroke="#333333" stroke-width="0.8"/>
+    <rect x="886.0" y="598.0" width="16.0" height="16.0" fill="#EBB882" stroke="#333333" stroke-width="0.8"/>
+    <rect x="902.0" y="598.0" width="16.0" height="16.0" fill="#9BBCE8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="918.0" y="598.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="934.0" y="598.0" width="16.0" height="16.0" fill="#E5989B" stroke="#333333" stroke-width="0.8"/>
+    <rect x="950.0" y="598.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="886.0" y="614.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="902.0" y="614.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="918.0" y="614.0" width="16.0" height="16.0" fill="#E5989B" stroke="#333333" stroke-width="0.8"/>
+    <rect x="934.0" y="614.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="950.0" y="614.0" width="16.0" height="16.0" fill="#9FD1A8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="886.0" y="630.0" width="16.0" height="16.0" fill="#9FD1A8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="902.0" y="630.0" width="16.0" height="16.0" fill="#BFA9D9" stroke="#333333" stroke-width="0.8"/>
+    <rect x="918.0" y="630.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+    <rect x="934.0" y="630.0" width="16.0" height="16.0" fill="#9FD1A8" stroke="#333333" stroke-width="0.8"/>
+    <rect x="950.0" y="630.0" width="16.0" height="16.0" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
     <text x="880.0" y="574.0" text-anchor="end" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#334155">v₁</text>
     <text x="880.0" y="590.0" text-anchor="end" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#334155">v₂</text>
     <text x="880.0" y="606.0" text-anchor="end" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#334155">v₃</text>
     <text x="880.0" y="622.0" text-anchor="end" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#334155">v₄</text>
     <text x="880.0" y="638.0" text-anchor="end" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#334155">v₅</text>
     <text x="926.0" y="659.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#1E293B">Edge Encoding B_edge</text>
-    <line x1="1152.0" y1="482.0" x2="1086.0" y2="556.0" stroke="#F87171" stroke-width="1.8" stroke-dasharray="4,3"/>
-    <line x1="1152.0" y1="482.0" x2="1176.0" y2="586.0" stroke="#FB923C" stroke-width="1.8" stroke-dasharray="4,3"/>
-    <line x1="1152.0" y1="482.0" x2="1262.0" y2="492.0" stroke="#4ADE80" stroke-width="1.8" stroke-dasharray="4,3"/>
-    <line x1="1086.0" y1="556.0" x2="1176.0" y2="586.0" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="4,3"/>
-    <line x1="1086.0" y1="556.0" x2="1262.0" y2="492.0" stroke="#A78BFA" stroke-width="1.8" stroke-dasharray="4,3"/>
-    <line x1="1176.0" y1="586.0" x2="1276.0" y2="568.0" stroke="#F87171" stroke-width="1.8" stroke-dasharray="4,3"/>
-    <line x1="1276.0" y1="568.0" x2="1262.0" y2="492.0" stroke="#4ADE80" stroke-width="1.8" stroke-dasharray="4,3"/>
-    <circle cx="1152.0" cy="482.0" r="18.0" fill="#0D9488" stroke="#1E293B" stroke-width="1.3"/>
+    <line x1="1152.0" y1="482.0" x2="1086.0" y2="556.0" stroke="#D66B70" stroke-width="1.8" stroke-dasharray="4,3"/>
+    <line x1="1152.0" y1="482.0" x2="1176.0" y2="586.0" stroke="#DC9249" stroke-width="1.8" stroke-dasharray="4,3"/>
+    <line x1="1152.0" y1="482.0" x2="1262.0" y2="492.0" stroke="#67AD73" stroke-width="1.8" stroke-dasharray="4,3"/>
+    <line x1="1086.0" y1="556.0" x2="1176.0" y2="586.0" stroke="#5D8CC4" stroke-width="1.8" stroke-dasharray="4,3"/>
+    <line x1="1086.0" y1="556.0" x2="1262.0" y2="492.0" stroke="#977AC0" stroke-width="1.8" stroke-dasharray="4,3"/>
+    <line x1="1176.0" y1="586.0" x2="1276.0" y2="568.0" stroke="#D66B70" stroke-width="1.8" stroke-dasharray="4,3"/>
+    <line x1="1276.0" y1="568.0" x2="1262.0" y2="492.0" stroke="#67AD73" stroke-width="1.8" stroke-dasharray="4,3"/>
+    <circle cx="1152.0" cy="482.0" r="18.0" fill="#4E948A" stroke="#1E293B" stroke-width="1.3"/>
     <text x="1152.0" y="456.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#1E293B">v₁</text>
-    <circle cx="1086.0" cy="556.0" r="12.0" fill="#99F6E4" stroke="#1E293B" stroke-width="1.3"/>
+    <circle cx="1086.0" cy="556.0" r="12.0" fill="#C2DDD8" stroke="#1E293B" stroke-width="1.3"/>
     <text x="1086.0" y="536.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#1E293B">v₂</text>
-    <circle cx="1176.0" cy="586.0" r="15.0" fill="#38BDF8" stroke="#1E293B" stroke-width="1.3"/>
+    <circle cx="1176.0" cy="586.0" r="15.0" fill="#74A5CE" stroke="#1E293B" stroke-width="1.3"/>
     <text x="1176.0" y="563.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#1E293B">v₃</text>
-    <circle cx="1276.0" cy="568.0" r="13.0" fill="#86EFAC" stroke="#1E293B" stroke-width="1.3"/>
+    <circle cx="1276.0" cy="568.0" r="13.0" fill="#A8CFA9" stroke="#1E293B" stroke-width="1.3"/>
     <text x="1276.0" y="547.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#1E293B">v₄</text>
-    <circle cx="1262.0" cy="492.0" r="11.0" fill="#FDE68A" stroke="#1E293B" stroke-width="1.3"/>
+    <circle cx="1262.0" cy="492.0" r="11.0" fill="#E6C78A" stroke="#1E293B" stroke-width="1.3"/>
     <text x="1262.0" y="473.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#1E293B">v₅</text>
   </g>
   <g id="layer-annotations">
-    <text x="680.0" y="22.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#0F172A">(a) ST-GraphODE: Reverse Graph ODE-RNN Encoder → Variational Posterior → Forward Graph Neural ODE Decoder</text>
-    <text x="36.0" y="123.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#0284C7">Node v₁</text>
-    <text x="36.0" y="181.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#0D9488">Node v₂</text>
-    <text x="36.0" y="239.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#D97706">Node v₃</text>
-    <text x="109.0" y="272.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#334155">Non-uniform t₀ … tₖ</text>
-    <text x="109.0" y="290.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.5" font-weight="bold" font-style="italic" fill="#0F172A">X ∈ ℝ(N × K)</text>
-    <text x="266.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E293B">tₖ</text>
-    <text x="253.0" y="264.0" text-anchor="end" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.4" font-weight="normal" font-style="italic" fill="#166534">x(tₖ)</text>
-    <text x="326.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E293B">tₖ₋₁</text>
-    <text x="420.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E293B">tᵢ</text>
-    <text x="528.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E293B">t₁</text>
-    <text x="596.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E293B">t₀</text>
-    <text x="583.0" y="260.0" text-anchor="end" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.4" font-weight="normal" font-style="italic" fill="#166534">x(t₀)</text>
-    <text x="372.0" y="214.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#047857">Continuous ODE</text>
-    <text x="476.0" y="92.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#065F46">Graph-GRU Jump</text>
-    <text x="266.0" y="118.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#065F46">H(tₖ)</text>
-    <text x="596.0" y="102.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="bold" font-style="italic" fill="#065F46">H(t₀)</text>
-    <text x="686.0" y="110.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="bold" font-style="italic" fill="#1E3A8A">q(Z₀ | X, G)</text>
-    <text x="732.0" y="166.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="18" font-weight="bold" font-style="normal" fill="#1E293B">~</text>
-    <text x="1070.0" y="86.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#B91C1C">Extrapolation (t &gt; tₖ)</text>
-    <text x="776.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E293B">t₀</text>
-    <text x="776.0" y="154.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.5" font-weight="bold" font-style="italic" fill="#991B1B">Z₀</text>
-    <text x="854.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E293B">t₁</text>
-    <text x="854.0" y="141.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#991B1B">Z(t₁)</text>
-    <text x="950.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E293B">tₖ</text>
-    <text x="950.0" y="163.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#991B1B">Z(tₖ)</text>
-    <text x="1034.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E293B">tₖ₊₁</text>
-    <text x="1114.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E293B">tₘ</text>
-    <text x="1114.0" y="157.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#991B1B">Z(tₘ)</text>
-    <text x="898.0" y="232.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#475569">Readout Head</text>
-    <text x="1192.0" y="123.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#0284C7">ŷ (Node v₁)</text>
-    <text x="1192.0" y="181.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#0D9488">ŷ (Node v₂)</text>
-    <text x="1192.0" y="239.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#D97706">ŷ (Node v₃)</text>
-    <text x="1258.0" y="272.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#334155">Arbitrary Query t</text>
-    <text x="1258.0" y="292.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.2" font-weight="bold" font-style="italic" fill="#991B1B">x̂(t₀…tₘ) ∈ ℝ(N × M)</text>
-    <text x="955.0" y="364.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="italic" fill="#991B1B">Expand ODE Vector Field f_θ(Z(t), G)</text>
-    <text x="106.0" y="436.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#0F172A">Latent Node States Z(t)</text>
-    <text x="44.0" y="486.0" text-anchor="end" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#1E293B">v₁</text>
-    <text x="44.0" y="534.0" text-anchor="end" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#1E293B">v₂</text>
-    <text x="44.0" y="582.0" text-anchor="end" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#1E293B">v₃</text>
-    <text x="28.0" y="536.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#B45309" transform="rotate(-90 28.0 536.0)">Nodes N</text>
-    <text x="99.0" y="630.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#0369A1">Features D</text>
-    <text x="748.0" y="488.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="14" font-weight="bold" font-style="italic" fill="#991B1B">dZ / dt</text>
-    <text x="748.0" y="510.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#B91C1C">ODE Derivative</text>
-    <text x="684.0" y="412.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="bold" font-style="italic" fill="#4F46E5">Structural Bias Injection: + B_sp + B_edge</text>
-    <text x="1182.0" y="630.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="normal" font-style="italic" fill="#64748B">Node size = degree · Dashed color = link type</text>
+    <text x="680.0" y="22.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#1E1E1E">(a) ST-GraphODE: Reverse Graph ODE-RNN Encoder → Variational Posterior → Forward Graph Neural ODE Decoder</text>
+    <text x="36.0" y="123.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#2B6CB0">Node v₁</text>
+    <text x="36.0" y="181.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#2A857C">Node v₂</text>
+    <text x="36.0" y="239.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#C87D1E">Node v₃</text>
+    <text x="109.0" y="272.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#595959">Non-uniform t₀ … tₖ</text>
+    <text x="109.0" y="290.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.5" font-weight="bold" font-style="italic" fill="#1E1E1E">X ∈ ℝ(N × K)</text>
+    <text x="266.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E1E1E">tₖ</text>
+    <text x="253.0" y="264.0" text-anchor="end" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.4" font-weight="normal" font-style="italic" fill="#1E1E1E">x(tₖ)</text>
+    <text x="326.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E1E1E">tₖ₋₁</text>
+    <text x="420.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E1E1E">tᵢ</text>
+    <text x="528.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E1E1E">t₁</text>
+    <text x="596.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E1E1E">t₀</text>
+    <text x="583.0" y="260.0" text-anchor="end" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.4" font-weight="normal" font-style="italic" fill="#1E1E1E">x(t₀)</text>
+    <text x="372.0" y="214.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#2B8A5E">Continuous ODE</text>
+    <text x="476.0" y="92.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#1A5E3F">Graph-GRU Jump</text>
+    <text x="266.0" y="118.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#1E1E1E">H(tₖ)</text>
+    <text x="596.0" y="102.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="bold" font-style="italic" fill="#1E1E1E">H(t₀)</text>
+    <text x="686.0" y="110.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="bold" font-style="italic" fill="#1E1E1E">q(Z₀ | X, G)</text>
+    <text x="732.0" y="166.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="18" font-weight="bold" font-style="normal" fill="#1E1E1E">~</text>
+    <text x="1070.0" y="86.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#C93B3B">Extrapolation (t &gt; tₖ)</text>
+    <text x="776.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E1E1E">t₀</text>
+    <text x="776.0" y="154.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.5" font-weight="bold" font-style="italic" fill="#1E1E1E">Z₀</text>
+    <text x="854.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E1E1E">t₁</text>
+    <text x="854.0" y="141.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#1E1E1E">Z(t₁)</text>
+    <text x="950.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E1E1E">tₖ</text>
+    <text x="950.0" y="163.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#1E1E1E">Z(tₖ)</text>
+    <text x="1034.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E1E1E">tₖ₊₁</text>
+    <text x="1114.0" y="320.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.8" font-weight="normal" font-style="italic" fill="#1E1E1E">tₘ</text>
+    <text x="1114.0" y="157.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="9.5" font-weight="normal" font-style="italic" fill="#1E1E1E">Z(tₘ)</text>
+    <text x="898.0" y="232.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="normal" font-style="normal" fill="#595959">Readout Head</text>
+    <text x="1192.0" y="123.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#2B6CB0">ŷ (Node v₁)</text>
+    <text x="1192.0" y="181.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#2A857C">ŷ (Node v₂)</text>
+    <text x="1192.0" y="239.0" text-anchor="start" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#C87D1E">ŷ (Node v₃)</text>
+    <text x="1258.0" y="272.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#595959">Arbitrary Query t</text>
+    <text x="1258.0" y="292.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10.2" font-weight="bold" font-style="italic" fill="#C93B3B">x̂(t₀…tₘ) ∈ ℝ(N × M)</text>
+    <text x="955.0" y="364.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="italic" fill="#C93B3B">Expand ODE Vector Field f_θ(Z(t), G)</text>
+    <text x="106.0" y="436.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="11" font-weight="bold" font-style="normal" fill="#1E1E1E">Latent Node States Z(t)</text>
+    <text x="44.0" y="486.0" text-anchor="end" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#1E1E1E">v₁</text>
+    <text x="44.0" y="534.0" text-anchor="end" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#1E1E1E">v₂</text>
+    <text x="44.0" y="582.0" text-anchor="end" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="normal" font-style="italic" fill="#1E1E1E">v₃</text>
+    <text x="28.0" y="536.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="bold" font-style="normal" fill="#A66E1F" transform="rotate(-90 28.0 536.0)">Nodes N</text>
+    <text x="99.0" y="630.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#3A6B9C">Features D</text>
+    <text x="748.0" y="488.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="14" font-weight="bold" font-style="italic" fill="#C93B3B">dZ / dt</text>
+    <text x="748.0" y="510.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.8" font-weight="bold" font-style="normal" fill="#1E1E1E">ODE Derivative</text>
+    <text x="684.0" y="412.0" text-anchor="middle" dominant-baseline="central" font-family="&#x27;Times New Roman&#x27;, Georgia, serif" font-size="10" font-weight="bold" font-style="italic" fill="#264B8A">Structural Bias Injection: + B_sp + B_edge</text>
+    <text x="1182.0" y="630.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, &#x27;Helvetica Neue&#x27;, &#x27;PingFang SC&#x27;, &#x27;Microsoft YaHei&#x27;, sans-serif" font-size="9.2" font-weight="normal" font-style="italic" fill="#595959">Node size = degree · Dashed color = link type</text>
   </g>
 </svg>
